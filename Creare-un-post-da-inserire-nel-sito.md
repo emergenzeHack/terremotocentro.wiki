@@ -13,7 +13,7 @@ Il file dovrà essere compilato come un normale file di testo con questo formato
     
     Questo è il primo post di un sito informativo sul terremoto del 24 Agosto 2016 avvenuto in Italia. Sotto la mappa delle zone principalmente colpite.
  
-Nel campo layout si dovrà inserire la categoria in cui si vuol inserire il post ("post" per la pagina del Blog, "donare" per la pagina Vuoi Donare?, "bisogno" per la pagina Hai Bisogno?)
+Nel campo layout si dovrà inserire la categoria in cui si vuol inserire il post (**post** per la pagina del Blog, **donare** per la pagina Vuoi Donare?, **bisogno** per la pagina Hai Bisogno?, **mappe** per la pagina Mappe)
 
 Nel campo title va messo il titolo del post.
 
