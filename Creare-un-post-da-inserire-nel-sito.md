@@ -27,6 +27,6 @@ Per inserire immagini il modo é semplicemente
 
     ![Caption Figura](figura.png)
 
-dove il testo viene inserito come didascalia e testo alternativo della figura. L'immagine dovrà essere archiviata online on insieme al post oppure dovrà essere referenziata con un link se è già online.
+dove il testo viene inserito come didascalia e testo alternativo della figura. L'immagine dovrà essere archiviata online o insieme al post oppure dovrà essere indicata con un link se è già online.
 
 Liste numerate e non possono essere semplicemente create utilizzando un simbolo – o * per ogni oggetto della lista.
