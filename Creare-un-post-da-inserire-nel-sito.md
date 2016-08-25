@@ -1,6 +1,6 @@
-Per creare un post da inserire in questo sito devi creare sul tuo pc un file con estensione .md
-
-Questo file sarà importato poi nel repository Github in modo che sia visibile a tutti nella relativa sezione.
+Per creare un post da inserire in questo sito puoi operare in due modi alternativi:
+- se non hai dimestichezza con github, inserisci i dati in [questo foglio Google](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/htmlview), qualcuno si occuperà di geestirli ed inserirli.
+- se hai dimestichezza con github puoi creare sul tuo pc un file con estensione .md Questo file sarà importato poi nel repository Github in modo che sia visibile a tutti nella relativa sezione. Procedi poi come segue.
 
 Il file dovrà essere nominato in questo modo "AAAA-M-GG-TITOLO-SENZA-SPAZI.md" ad esempio "2016-8-24-Siamo-online.md"
 
