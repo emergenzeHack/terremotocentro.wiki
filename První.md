@@ -1,1 +1,0 @@
-Nevím, co dělám, kde to dělám, jak to dělám a už vůbec ne proč to dělám, ale vím, že už mi tohle solidně leze na nervy. # # 
