@@ -4,14 +4,7 @@ Per creare un post da inserire in questo sito puoi operare in due modi alternati
 
 Il file dovrà essere nominato in questo modo "AAAA-M-GG-TITOLO-SENZA-SPAZI.md" ad esempio "2016-8-24-Siamo-online.md"
 
-Il file dovrà essere compilato come un normale file di testo con questo formato
-
-    ---
-    layout: post
-    title: Siamo online!
-    ---
-    
-    Questo è il primo post di un sito informativo sul terremoto del 24 Agosto 2016 avvenuto in Italia. Sotto la mappa delle zone principalmente colpite.
+Il file dovrà essere compilato come un normale file di testo a partire da uno [come questo](https://raw.githubusercontent.com/emergenzeHack/terremotocentro/master/_posts/2016-8-26-usare-waze.md) 
  
 Nel campo layout si dovrà inserire la categoria in cui si vuol inserire il post (**blog** per la pagina del Blog, **donare** per la pagina Vuoi Donare?, **bisogno** per la pagina Hai Bisogno?, **mappe** per la pagina Mappe, **contatti** per i Contatti e **alloggi** per gli Alloggi)
 
