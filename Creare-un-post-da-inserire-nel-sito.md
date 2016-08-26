@@ -1,6 +1,6 @@
 Per creare un post da inserire in questo sito puoi operare in due modi alternativi:
-- se non hai dimestichezza con github, inserisci i dati in [questo foglio Google](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/htmlview), qualcuno si occuperà di geestirli ed inserirli.
-- se hai dimestichezza con github puoi creare sul tuo pc un file con estensione .md Questo file sarà importato poi nel repository Github in modo che sia visibile a tutti nella relativa sezione. Procedi poi come segue.
+- se devi inserire dati, riferimenti e link usa [questo foglio Google](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/htmlview), qualcuno si occuperà di gestirli ed inserirli.
+- se vuoi fare un POST puoi creare sul tuo pc un file con estensione .md Questo file sarà importato poi nel repository Github in modo che sia visibile a tutti nella relativa sezione. Procedi poi come segue.
 
 Il file dovrà essere nominato in questo modo "AAAA-M-GG-TITOLO-SENZA-SPAZI.md" ad esempio "2016-8-24-Siamo-online.md"
 
@@ -13,7 +13,7 @@ Il file dovrà essere compilato come un normale file di testo con questo formato
     
     Questo è il primo post di un sito informativo sul terremoto del 24 Agosto 2016 avvenuto in Italia. Sotto la mappa delle zone principalmente colpite.
  
-Nel campo layout si dovrà inserire la categoria in cui si vuol inserire il post (**post** per la pagina del Blog, **donare** per la pagina Vuoi Donare?, **bisogno** per la pagina Hai Bisogno?, **mappe** per la pagina Mappe, **contatti** per i Contatti e **alloggi** per gli Alloggi)
+Nel campo layout si dovrà inserire la categoria in cui si vuol inserire il post (**blog** per la pagina del Blog, **donare** per la pagina Vuoi Donare?, **bisogno** per la pagina Hai Bisogno?, **mappe** per la pagina Mappe, **contatti** per i Contatti e **alloggi** per gli Alloggi)
 
 Nel campo title va messo il titolo del post.
 
