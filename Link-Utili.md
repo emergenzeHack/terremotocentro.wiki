@@ -21,7 +21,8 @@ https://github.com/emergenzeHack/terremotocentro/issues
 [Installare Jekyll](https://jekyllrb.com/docs/installation/)
 
 [Usare Jekyll per fare prove offline](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/)
-Ciao
+
+
 ## Link all'archivio dei Tweet
 https://docs.google.com/spreadsheets/d/14tzIRMOWrppiYAnTovEHzm-6Yv3ZATmvRBN134LbnqQ/edit#gid=400689247
 
