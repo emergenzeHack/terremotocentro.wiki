@@ -1,10 +1,23 @@
-# URL utili
+(LINK)[http://www.terremotocentroitalia.info]
+
+## Repository Github del Progetto
+(LINK)[https://github.com/emergenzeHack/terremotocentro]
+
+## Foglio Google condiviso per raccolta dati
+(LINK)(https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888)
+
+## Link ai task su cui si può contribuire a lavorare
+(LINK)[https://github.com/emergenzeHack/terremotocentro/issues]
+
+## Repository ufficiale di jekyll strumento utilizzato per generare il sito.
+[LINK](https://github.com/barryclark/jekyll-now)
+[Installare Jekyll](https://jekyllrb.com/docs/installation/)
 
 ## Download dati foglio di lavoro in formato CSV
 
 Il foglio di lavoro condiviso è questo [https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg) 
 
-Può essere utile accedere ai dati in formato CSV. A seguire si possono inserire gli URL per accedere ai fogli in questo formato.
+Può essere utile accedere ai dati in formato CSV. A seguire si possono inserire gli URL per accedere ai fogli in questo formato
 
 | Foglio | URL | Note |
 | --- | --- | --- |
