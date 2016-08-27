@@ -17,6 +17,9 @@ https://github.com/emergenzeHack/terremotocentro/issues
 
 [Installare Jekyll](https://jekyllrb.com/docs/installation/)
 
+## Link all'archivio dei Tweet
+https://docs.google.com/spreadsheets/d/14tzIRMOWrppiYAnTovEHzm-6Yv3ZATmvRBN134LbnqQ/edit#gid=400689247
+
 ## Download dati foglio di lavoro in formato CSV
 
 Il foglio di lavoro condiviso è questo [https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg) 
