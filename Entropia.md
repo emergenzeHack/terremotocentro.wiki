@@ -4,7 +4,7 @@
 
 Il foglio di lavoro condiviso è questo [https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg) 
 
-Può essere utile accedere ai dati in formato CSV. A seguire si possono inserire gli URL per accedere ai fogli in questo fomrato
+Può essere utile accedere ai dati in formato CSV. A seguire si possono inserire gli URL per accedere ai fogli in questo formato.
 
 | Foglio | URL | Note |
 | --- | --- | --- |
