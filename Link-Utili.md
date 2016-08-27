@@ -12,8 +12,9 @@ https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduw
 ## Link ai task su cui si può contribuire a lavorare
 https://github.com/emergenzeHack/terremotocentro/issues
 
-## Repository ufficiale di jekyll strumento utilizzato per generare il sito.
+## Repository ufficiale di jekyll utilizzato per generare il sito.
 [Jekyll](https://github.com/barryclark/jekyll-now)
+
 [Installare Jekyll](https://jekyllrb.com/docs/installation/)
 
 ## Download dati foglio di lavoro in formato CSV
