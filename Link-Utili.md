@@ -3,6 +3,12 @@ Di seguito tutti i link utili per chi collabora con noi.
 ## Sito Web
 http://www.terremotocentroitalia.info
 
+## Mail
+[mail](mailto:terremotocentroita@gmail.com)
+
+## Logo
+https://drive.google.com/open?id=0Bxr0uKr9EhQ5UFZXdFQ5OUVwRDA
+
 ## Repository Github del Progetto
 https://github.com/emergenzeHack/terremotocentro
 
