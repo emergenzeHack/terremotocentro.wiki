@@ -9,6 +9,9 @@ https://github.com/emergenzeHack/terremotocentro
 ## Foglio Google condiviso per raccolta dati
 https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888
 
+## Cartelle per raccolta foto e video
+https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ
+
 ## Link ai task su cui si può contribuire a lavorare
 https://github.com/emergenzeHack/terremotocentro/issues
 
