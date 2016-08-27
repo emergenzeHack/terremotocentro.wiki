@@ -1,13 +1,16 @@
-(LINK)[http://www.terremotocentroitalia.info]
+Di seguito tutti i link utili per chi collabora con noi.
+
+## Sito Web
+[http://www.terremotocentroitalia.info]
 
 ## Repository Github del Progetto
-(LINK)[https://github.com/emergenzeHack/terremotocentro]
+[https://github.com/emergenzeHack/terremotocentro]
 
 ## Foglio Google condiviso per raccolta dati
-(LINK)(https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888)
+[https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888]
 
 ## Link ai task su cui si può contribuire a lavorare
-(LINK)[https://github.com/emergenzeHack/terremotocentro/issues]
+[https://github.com/emergenzeHack/terremotocentro/issues]
 
 ## Repository ufficiale di jekyll strumento utilizzato per generare il sito.
 [LINK](https://github.com/barryclark/jekyll-now)
