@@ -13,9 +13,11 @@ A livello di strumenti potreste aver bisogno:
 - strumenti mobile (Android e iOS) e anche uno o più PC portatili.
 - se riuscite a fare hotspot-wifi per le persone in campo forse potrebbe essere utile se siete in zona dove ce ne sono pochi.
 
-## Canali di introduzione informazioni
+## Canali di raccolta informazioni
 
 A livello di canali per registrare le informazioni abbiamo
+
+- [Gruppo Facebook](https://www.facebook.com/groups/1758670357733881/)
 
 - [Gruppo Telegram di Coordinamento](https://telegram.me/joinchat/BgW6eEBsI3rLKsJk9L7FJg)
 
@@ -26,6 +28,6 @@ In particolare esiste un foglio Bollettino che attualmente stiamo usando per avv
 - [Cartella Google per archiviare foto e video da PC o da mobile]
 (https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ)
 
-## Strumenti Mobile utili
+## Strumenti per raccolta informazioni via Mobile
 ...
 
