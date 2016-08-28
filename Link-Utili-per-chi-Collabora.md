@@ -16,6 +16,7 @@ https://github.com/emergenzeHack/terremotocentro
 https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888
 
 ## Cartelle per raccolta foto e video
+Questa cartella verrà periodicamente svuotata e archiviata sul portale [Archive](https://archive.org/). Non spaventarti se non trovi più le tue foto. le custodiamo altrove!
 https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ
 
 ## Link ai task su cui si può contribuire a lavorare
