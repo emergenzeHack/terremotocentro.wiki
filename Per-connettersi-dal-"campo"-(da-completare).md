@@ -5,11 +5,15 @@ Le persone che saranno sul posto dovrebbero essere istruite sui nostri canali da
 
 Come regola generale alle informazioni testuali che inserite darei un TAG identificativo anche del vostro punto (es #campo_XXX) in modo da avere una fonte e poterla ritrovare. Il codice XXX vi verrà fornito non appena ci comunicherete tramite il nostro [indirizzo mail](mailto:terremotocentroita@gmail.com) che avete un punto di appoggio in campo. 
 
-A livello di strumenti potreste aver bisogno
+A livello di strumenti potreste aver bisogno:
 
-- di una connessione internet buona
+## Strumentazione
+
+- una connessione internet buona
 - strumenti mobile (Android e iOS) e anche uno o più PC portatili.
 - se riuscite a fare hotspot-wifi per le persone in campo forse potrebbe essere utile se siete in zona dove ce ne sono pochi.
+
+## Canali di introduzione informazioni
 
 A livello di canali per registrare le informazioni abbiamo
 
@@ -22,5 +26,6 @@ In particolare esiste un foglio Bollettino che attualmente stiamo usando per avv
 - [Cartella Google per archiviare foto e video da PC o da mobile]
 (https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ)
 
-Strumenti Mobile utili...
+## Strumenti Mobile utili
+...
 
