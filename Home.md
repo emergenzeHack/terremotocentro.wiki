@@ -1,14 +1,20 @@
-Benvenuto nel WIKI di [TerremotoCentroItalia](https://emergenzehack.github.io/terremotocentro/).
+Benvenuto nel wiki di [TerremotoCentroItalia](http://www.terremotocentroitalia.info), una community basata sui *social media*.
 
 Qui puoi leggere come contribuire con noi al progetto.
 
-TerremotoCentroItalia è una community basata sui Social Media ed il [sito](https://emergenzehack.github.io/terremotocentro/) è creato con [Github](http://www.github.com). 
+## Il sito
 
-Cosa è Github? E' una delle più grandi piattaforme per condividere progetti e sviluppare assieme! 
-Contrariamente a quanto può apparire non è una piattaforma solo per sviluppatori software ma anche per persone che hanno progettato qualunque cosa e l'hanno documentata e vogliono condividerla con altri per aumentare le possibilità di riusare i progetti.
+Il [nostro sito](http://www.terremotocentroitalia.info) è creato con [Github](http://www.github.com). 
 
-Attenzione! TerremotoCentroItalia è un progetto in divenire, per ogni suggerimento per miglioramenti apri un [issue qui](https://github.com/emergenzeHack/terremotocentro/issues)! 
+Cosa è Github? È una delle più grandi piattaforme per condividere progetti e sviluppare assieme! 
+Contrariamente a quanto può apparire non è solo una piattaforma per sviluppatori software, ma è un potente strumento per tutti coloro che hanno un progetto documentato e vogliono condividerlo con altri, in modo da favorirne la possibilità di riuso.
 
-Se invece vuoi consultare la lista di tutto quello che c'è ancora da fare guarda [qua](https://github.com/emergenzeHack/terremotocentro/issues)
+##  Aiutaci a migliorare
 
-Aspettiamo il tuo aiuto!
+*TerremotoCentroItalia è un progetto in divenire*, per suggerire miglioramenti apri un [issue qui](https://github.com/emergenzeHack/terremotocentro/issues). Alla stessa pagina puoi vedere le segnalazioni aperte dagli altri utenti; da lì puoi vedere quello che c'è ancora da fare e da sistemare.
+
+Grazie, aspettiamo il tuo aiuto!
+
+## Informazioni tecniche
+
+Nella sidebar a fianco trovi le istruzioni pratiche su come usare Github, creare una copia del sito sul tuo PC per contribuire allo sviluppo, e molto altro! Buon lavoro :muscle: :muscle: 
