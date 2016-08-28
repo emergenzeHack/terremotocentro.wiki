@@ -27,3 +27,18 @@ Eseguiamo, sempre nella cartella terremotocentro, `bundle exec jekyll serve`
 Il programma stamperà a video l'indirizzo da aprire nel browser, che sarà del tipo http://127.0.0.1:4000/.
 
 Ecco fatto, tutto qui! Buon lavoro :muscle: 
+
+## Risoluzione di eventuali errori
+#### Comparsa dell'errore: Invalid date '<%= Time.now.strftime('%Y-%m-%d %H:%M:%S %z') %>'
+Se si sono installate le dipendenze del progetto in ./vendor invece che a livello globale (evitando di usare sudo quindi),
+
+nella directory ./vendor saranno presenti dei test di jekyll che pero' non saranno eseguiti correttamente,
+
+per risolvere e' necessario aggiungere
+
+`exclude: [vendor]`
+
+alla fine del file _config.yml
+
+
+[Fonte](https://github.com/jekyll/jekyll/issues/2938)
