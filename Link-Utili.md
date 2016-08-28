@@ -21,6 +21,9 @@ https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ
 ## Link ai task su cui si può contribuire a lavorare
 https://github.com/emergenzeHack/terremotocentro/issues
 
+## Mappa unica delle segnalazioni condivise
+http://umap.openstreetmap.fr/it/map/segnalazioni-terremotocentroitalia-bot-telegram_100019#12/42.6889/13.3055
+
 ## Repository ufficiale di jekyll utilizzato per generare il sito.
 [Jekyll](https://github.com/barryclark/jekyll-now)
 
