@@ -25,6 +25,9 @@ https://github.com/emergenzeHack/terremotocentro/issues
 ## Mappa unica delle segnalazioni condivise
 http://umap.openstreetmap.fr/it/map/segnalazioni-terremotocentroitalia-bot-telegram_100019#12/42.6889/13.3055
 
+## Riunioni Ordine del Giorno
+https://docs.google.com/spreadsheets/d/1aGWyqv23_k5JJZ6x__VNZioL_C8FME1yIlfCUIbJzb8/edit#gid=0
+
 ## Repository ufficiale di jekyll utilizzato per generare il sito.
 [Jekyll](https://github.com/barryclark/jekyll-now)
 
