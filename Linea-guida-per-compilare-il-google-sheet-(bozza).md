@@ -26,7 +26,7 @@ La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoC
 
 È pubblico, accessibile a tutti e va monitorato costantemente per non perdere di vista nessuna comunicazione importante. Per aiutarci abbiamo un [feed RSS](https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) che raccoglie tutti i post scritti.
 
-Per evitare doppioni, una volta inserite le informazioni nel Google Sheet, segnala con un commento che il post è stato preso in carico. Ad esempio, puoi scrivere: "Ok, inserito in http://terremotocentroitalia.info/donazioni/" - ricordati di cambiare il link perché si riferisca alla sezione opportuna del nostro sito.
+Per evitare doppioni, una volta inserite le informazioni nel Google Sheet, segnala con un commento che il post è stato preso in carico. Ad esempio, puoi scrivere: *Ok, inserito in http://terremotocentroitalia.info/donazioni/, apparirà a breve* - ricordati di cambiare il link perché si riferisca alla sezione opportuna del nostro sito.
 
 ## Informazioni tecniche
 
