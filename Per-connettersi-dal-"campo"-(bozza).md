@@ -29,5 +29,8 @@ In particolare esiste un foglio Bollettino che attualmente stiamo usando per avv
 (https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ)
 
 ## Strumenti per raccolta informazioni via Mobile
-...
+
+- [Per raccolta foto e video usa questo gruppo Flickr](https://www.flickr.com/groups/3003557@N20/)
+
+- [Per mappare le wifi usa questa app Android](https://play.google.com/store/apps/details?id=net.wigle.wigleandroid)
 
