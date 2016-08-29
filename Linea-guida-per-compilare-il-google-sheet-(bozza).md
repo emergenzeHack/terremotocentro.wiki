@@ -36,7 +36,7 @@ Limitare la colonna "Descrizione" a eventuali informazioni aggiuntive sulla dest
 
 Compilare la colonna "Intestazione" con l'intestazione del conto, se diversa dal contenuto del campo "Chi". Se disponibile, indicare anche l'indirizzo dell'intestatario.
 
-Non inserire la parola "IBAN" o "BIC" prima del contenuto nelle relative celle: saranno inseriti automaticamente dal template del sito.
+L'intestazione di colonna sarà inserita automaticamente dal template del sito: non preporre dunque "IBAN" o "BIC" alle informazioni nei relativi campi.
 
 Compilare il campo IBAN come segue:
 
