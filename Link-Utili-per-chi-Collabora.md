@@ -36,7 +36,9 @@ https://docs.google.com/spreadsheets/d/1aGWyqv23_k5JJZ6x__VNZioL_C8FME1yIlfCUIbJ
 [Usare Jekyll per fare prove offline](https://help.github.com/articles/setting-up-your-github-pages-site-locally-with-jekyll/)
 
 ## Feed RSS
-Gruppo Facebook: https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia
+
+- Gruppo **Facebook**: https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia
+- nuove **issue** sul repo: http://feeds.feedburner.com/IssueDelProgettoTerremotocentroitalia
 
 ## Link all'archivio dei Tweet
 https://docs.google.com/spreadsheets/d/14tzIRMOWrppiYAnTovEHzm-6Yv3ZATmvRBN134LbnqQ/edit#gid=400689247
