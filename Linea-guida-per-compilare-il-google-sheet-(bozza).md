@@ -51,4 +51,8 @@ Indica Conto Corrente Postale e Causale negli appositi campi. ANCORA NIENTE MAIU
 
 ## Informazioni tecniche
 
-Lo script [`csvupdate.sh`](https://github.com/emergenzeHack/terremotocentro/blob/master/scripts/csvupdate.sh) provvede a caricare su Github gli aggiornamenti fatti allo sheet. *(`TODO`: l'aggiornamento avviene in tempo reale? o solo ogni 5-10 minuti? chi fa girare lo script?)*
+Lo script [`csvupdate.sh`](https://github.com/emergenzeHack/terremotocentro/blob/master/scripts/csvupdate.sh) provvede a caricare su Github gli aggiornamenti fatti.
+
+I dati presenti sul sito sono scaricati da uno [sheet *mirror*](https://docs.google.com/spreadsheets/d/1WL5BuoKQRM560VNctYOeDeineLeBwP7vtFlwltasASM/) dello sheet di lavoro. Il mirror aggiunge alcuni identificativi interni. **Per aggiungere colonne, devi andare anche a modificare il mirror** di conseguenza, modificando l'istruzione che importa i dati dal foglio di lavoro.
+
+*(`TODO`: l'aggiornamento avviene in tempo reale? o solo ogni 5-10 minuti? chi fa girare lo script?)*
