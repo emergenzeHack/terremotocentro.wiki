@@ -8,7 +8,7 @@ Il progetto si pone come scopo quello di aggregare e non disperdere contenuti ut
 
 In un momento di crisi è importante non disperdere i contenuti e soprattutto ricavare dati utili per utilizzarli se necessario durante e dopo l'emergenza.
 
-Il progetto è *non profit*. Chi vuole collaborare lo fa per sua scelta come privato, associazione, azienda ma è senza scopo di lucro.
+Il progetto è **non profit**. Chi vuole collaborare lo fa per sua scelta come privato, associazione, azienda ma è senza scopo di lucro.
 
 Non ammettiamo pena la eliminazione dalla community:
 - spam;
