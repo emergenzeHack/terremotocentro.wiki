@@ -1,4 +1,4 @@
-*In questa pagina trovi le informazioni utili a compilare ogni foglio e indicazioni utili a moderare le informazioni e i post nel gruppo Facebook.*
+*In questa pagina trovi le informazioni utili a compilare ogni foglio e indicazioni utili a moderare le informazioni e i post nel gruppo Facebook. Stiamo ancora scrivendo questa pagina, l'issue di riferimento per contribuire è il [#93](https://github.com/emergenzeHack/terremotocentro/issues/93)*
 
 Per gestire la maggior parte dei dati che trovi sul sito, usiamo [questo spreadsheet online](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888) su piattaforma Google Docs. Sono gestiti in questo modo:
 
@@ -45,7 +45,6 @@ Compila il campo IBAN come segue:
 Indica tutti gli IBAN disponibili, se più di uno. La banca d'appoggio non è fondamentale, ma inseriscila se indicata.
 
 Indica Conto Corrente Postale e Causale negli appositi campi. ANCORA NIENTE MAIUSCOLE, grazie :wink: 
-
 
 **È importante che tu inserisca un link**, per garantire la verificabilità delle informazioni; meglio il sito ufficiale della raccolta, piuttosto che articoli di giornale/riviste.
 
