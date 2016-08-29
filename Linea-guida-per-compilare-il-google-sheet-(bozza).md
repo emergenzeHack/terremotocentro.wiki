@@ -18,9 +18,9 @@ Per gestire la maggior parte dei dati che trovi sul sito, usiamo [questo spreads
 
 - **Riposati**! Quello che stai facendo è importante, ma devi fare delle pause ogni tanto. Meglio staccarsi da computer per un po' e tornare ad aiutarci belli riposati.
 
-- **Sii preciso**! Più informazioni riesci a raccogliere su una particolare iniziativa e meglio è. Cerca di compilare tutte le colonne e inserisci più informazioni possibili. Aggiungere un link è importante, perché consente di andare verificare l'attendibilità delle notizie raccolte. Segui il più possibile le istruzioni riportate qui sotto, per mantenere l'uniformità dei contenuti.
+- **Sii preciso**! Più informazioni riesci a raccogliere su una particolare iniziativa e meglio è. Cerca di compilare tutte le colonne e inserisci più informazioni possibili. Aggiungere un link è importante, perché consente di andare verificare l'attendibilità delle notizie raccolte. Segui il più possibile le istruzioni riportate qui sotto, per mantenere l'uniformità dei contenuti. Usa le maiuscole responsabilmente (MAI COSÌ, solo quando la grammatica lo prescrive).
 
-Grazie!
+Grazie per la tua disponibilità! :top: :top: 
 
 ## Il gruppo Facebook
 
@@ -32,22 +32,22 @@ Per evitare doppioni, una volta inserite le informazioni nel Google Sheet, segna
 
 ## Il foglio "Raccolte fondi"
 
-Limitare la colonna "Descrizione" a eventuali informazioni aggiuntive sulla destinazione del denaro, oppure a metodi per donare che non siano bonifico o bollettino postale (ad esempio, numeri di telefono, versamenti online, consegna di persona, etc). **Assolutamente non inserire qui l'IBAN o il numero di conto corrente postale**
+Limita la colonna "Descrizione" a eventuali informazioni aggiuntive sulla destinazione del denaro, oppure a metodi per donare che non siano bonifico o bollettino postale (ad esempio, numeri di telefono, versamenti online, consegna di persona, etc). **Assolutamente non inserire qui l'IBAN o il numero di conto corrente postale**
 
-Compilare la colonna "Intestazione" con l'intestazione del conto, se diversa dal contenuto del campo "Chi". Se disponibile, indicare anche l'indirizzo dell'intestatario.
+Compila la colonna "Intestazione" con l'intestazione del conto, se diversa dal contenuto del campo "Chi". Se disponibile, indica anche l'indirizzo dell'intestatario.
 
 L'intestazione di colonna sarà inserita automaticamente dal template del sito: non preporre dunque "IBAN" o "BIC" alle informazioni nei relativi campi.
 
-Compilare il campo IBAN come segue:
+Compila il campo IBAN come segue:
 
     IT01A 23456 78901 234567890123, presso Banca XY, filiale ZZ
     Conto corrente postale n° 123
 
-Indicare tutti gli IBAN disponibili, se più di uno. La banca d'appoggio non è fondamentale, ma va inserita se indicata.
+Indica tutti gli IBAN disponibili, se più di uno. La banca d'appoggio non è fondamentale, ma inseriscila se indicata.
 
 *(`TODO`: dove mettiamo la causale? il conto corrente postale va bene nel campo IBAN?)*
 
-**È importante inserire un link**, per garantire la verificabilità delle informazioni. Preferire il sito ufficiale della raccolta, piuttosto che giornali/riviste che lo indicano nei loro articoli.
+**È importante che tu inserisca un link**, per garantire la verificabilità delle informazioni; meglio il sito ufficiale della raccolta, piuttosto che articoli di giornale/riviste.
 
 
 ## Informazioni tecniche
