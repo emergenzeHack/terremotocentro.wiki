@@ -15,6 +15,10 @@ Contrariamente a quanto può apparire non è solo una piattaforma per sviluppato
 
 Grazie, aspettiamo il tuo aiuto!
 
+## Strumenti per le comunicazioni interne
+
+Per coordinarci usiamo un gruppo Telegram, a cui ti puoi unire [seguendo questo link](https://telegram.me/joinchat/BgW6eEBsI3rLKsJk9L7FJg). Non essere timido, fai tutte le domande che hai in mente!
+
 ## Informazioni tecniche
 
 Nella sidebar a fianco trovi le istruzioni pratiche su come usare Github, creare una copia del sito sul tuo PC per contribuire allo sviluppo, e molto altro! Buon lavoro :muscle: :muscle: 
