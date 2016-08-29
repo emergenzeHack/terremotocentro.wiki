@@ -20,6 +20,14 @@ Per gestire la maggior parte dei dati che trovi sul sito, usiamo [questo spreads
 
 - **Sii preciso**! Più informazioni riesci a raccogliere su una particolare iniziativa e meglio è. Cerca di compilare tutte le colonne e inserisci più informazioni possibili. Aggiungere un link è importante, perché consente di andare verificare l'attendibilità delle notizie raccolte.
 
+## Il gruppo Facebook
+
+La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoCentroItalia"](https://www.facebook.com/groups/1758670357733881/).
+
+È pubblico, accessibile a tutti e va monitorato costantemente per non perdere di vista nessuna comunicazione importante. Per aiutarci abbiamo un [feed RSS](https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) che raccoglie tutti i post scritti.
+
+Per evitare doppioni, una volta inserite le informazioni nel Google Sheet, segnala con un commento che il post è stato preso in carico. Ad esempio, puoi scrivere: "Ok, inserito in http://terremotocentroitalia.info/donazioni/" - ricordati di cambiare il link perché si riferisca alla sezione opportuna del nostro sito.
+
 ## Informazioni tecniche
 
 Lo script [`csvupdate.sh`](https://github.com/emergenzeHack/terremotocentro/blob/master/scripts/csvupdate.sh) provvede a caricare su Github gli aggiornamenti fatti allo sheet. *(`TODO`: l'aggiornamento avviene in tempo reale? o solo ogni 5-10 minuti? chi fa girare lo script?)*
