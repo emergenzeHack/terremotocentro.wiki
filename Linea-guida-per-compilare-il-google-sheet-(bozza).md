@@ -41,11 +41,11 @@ L'intestazione di colonna sarà inserita automaticamente dal template del sito: 
 Compila il campo IBAN come segue:
 
     IT01A 23456 78901 234567890123, presso Banca XY, filiale ZZ
-    Conto corrente postale n° 123
 
 Indica tutti gli IBAN disponibili, se più di uno. La banca d'appoggio non è fondamentale, ma inseriscila se indicata.
 
-*(`TODO`: dove mettiamo la causale? il conto corrente postale va bene nel campo IBAN?)*
+Indica Conto Corrente Postale e Causale negli appositi campi. ANCORA NIENTE MAIUSCOLE, grazie :wink: 
+
 
 **È importante che tu inserisca un link**, per garantire la verificabilità delle informazioni; meglio il sito ufficiale della raccolta, piuttosto che articoli di giornale/riviste.
 
