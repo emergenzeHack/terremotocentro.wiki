@@ -8,7 +8,7 @@ Il progetto si pone come scopo quello di aggregare e non disperdere contenuti ut
 
 In un momento di crisi è importante non disperdere i contenuti e soprattutto ricavare dati utili per utilizzarli se necessario durante e dopo l'emergenza.
 
-Il progetto è NO PROFIT. Chi vuole collaborare lo fa per sua scelta come privato, associazione, azienda ma è senza scopo di lucro.
+Il progetto è *non profit*. Chi vuole collaborare lo fa per sua scelta come privato, associazione, azienda ma è senza scopo di lucro.
 
 Non ammettiamo pena la eliminazione dalla community:
 - spam;
@@ -17,4 +17,4 @@ Non ammettiamo pena la eliminazione dalla community:
 
 Il taglio della comunicazione verso l'esterno deve essere quindi dato senza alcuna strumentalizzazione, parere politico, giudizio politico o comunque strumentale ad una campana. Il progetto nasce per informare non per parteggiare per nessuno.
 
-E' buona regola prima di inviare un comunicato stampa sottoporlo alla community tramite i canali di organizzazione in modo da avere feedback su quanto scritto sopra.
+È buona regola prima di inviare un comunicato stampa sottoporlo alla community tramite i canali di organizzazione in modo da avere feedback su quanto scritto sopra.
