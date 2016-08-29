@@ -19,6 +19,9 @@ https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduw
 Questa cartella verrà periodicamente svuotata e archiviata sul portale [Archive](https://archive.org/). Non spaventarti se non trovi più le tue foto. le custodiamo altrove!
 https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ
 
+Se usi Flickr per raccogliere foto questo il link del gruppo per affiliarti
+https://www.flickr.com/groups/3003557@N20/
+
 ## Link ai task su cui si può contribuire a lavorare
 https://github.com/emergenzeHack/terremotocentro/issues
 
