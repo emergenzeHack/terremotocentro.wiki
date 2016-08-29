@@ -4,4 +4,4 @@ Tutto il materiale del progetto segue questa politica di archiviazione. Ogni var
 
 2. Dati Spaziali sono archiviati su [questo repository github](https://github.com/emergenzeHack/terremotocentro_geodata)
 
-3. Foto e Video vengono archiviati su Google Drive in [questa cartella](https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ) e successivamente in modo automatico su [ARCHIVE] (https://archive.org/index.php).
+3. Foto e Video vengono archiviati su Google Drive in [questa cartella](https://drive.google.com/drive/u/0/folders/0B3_1qNRcoeWseTlOejNUaFlpMjQ) e successivamente in modo automatico su [archive.org] (https://archive.org/index.php).
