@@ -24,9 +24,11 @@ Grazie per la tua disponibilità! :top: :top:
 
 ## Il gruppo Facebook
 
-La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoCentroItalia"](https://www.facebook.com/groups/1758670357733881/).
+La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoCentroItalia"](https://www.facebook.com/groups/1758670357733881/). L'issue relativo è il [#43](https://github.com/emergenzeHack/terremotocentro/issues/43)
 
 È pubblico, accessibile a tutti e va monitorato costantemente per non perdere di vista nessuna comunicazione importante. Per aiutarci abbiamo un [feed RSS](https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) che raccoglie tutti i post scritti.
+
+Segnala casi di *spam* o i post volutamente a taglio politico o strumentale ad altri scopi. Il post segnalato deve essere rimosso se chi amministra conferma che non è appropriato. Approva tutti gli utenti che fanno richiesta di iscrizione
 
 Per evitare doppioni, una volta inserite le informazioni nel Google Sheet, segnala con un commento che il post è stato preso in carico. Ad esempio, puoi scrivere: *Ok, inserito in http://terremotocentroitalia.info/donazioni/, apparirà a breve* - ricordati di cambiare il link perché si riferisca alla sezione opportuna del nostro sito.
 
