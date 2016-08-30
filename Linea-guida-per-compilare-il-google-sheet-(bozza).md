@@ -24,32 +24,29 @@ Grazie per la tua disponibilità! :top: :top:
 
 ## Il gruppo Facebook
 
-La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoCentroItalia"](https://www.facebook.com/groups/1758670357733881/). L'issue relativo è il [#43](https://github.com/emergenzeHack/terremotocentro/issues/43)
+La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoCentroItalia"](https://www.facebook.com/groups/1758670357733881/). L'issue relativo è il [#43](https://github.com/emergenzeHack/terremotocentro/issues/43).
 
 È pubblico, accessibile a tutti e va monitorato costantemente per non perdere di vista nessuna comunicazione importante. Per aiutarci abbiamo un [feed RSS](https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) che raccoglie tutti i post scritti.
 
-Segnala casi di *spam* o i post volutamente a taglio politico o strumentale ad altri scopi. Il post segnalato deve essere rimosso se chi amministra conferma che non è appropriato. Approva tutti gli utenti che fanno richiesta di iscrizione
+Segnala casi di *spam* o i post volutamente a taglio politico o strumentale ad altri scopi. Il post segnalato deve essere rimosso se chi amministra conferma che non è appropriato. Approva tutti gli utenti che fanno richiesta di iscrizione.
 
 Per evitare doppioni, una volta inserite le informazioni nel Google Sheet, segnala con un commento che il post è stato preso in carico. Ad esempio, puoi scrivere: *Ok, inserito in http://terremotocentroitalia.info/donazioni/, apparirà a breve* - ricordati di cambiare il link perché si riferisca alla sezione opportuna del nostro sito.
 
 ## Il foglio "Raccolte fondi"
 
-Limita la colonna "Descrizione" a eventuali informazioni aggiuntive sulla destinazione del denaro, oppure a metodi per donare che non siano bonifico o bollettino postale (ad esempio, numeri di telefono, versamenti online, consegna di persona, etc). **Assolutamente non inserire qui l'IBAN o il numero di conto corrente postale**
+- Non preporre "IBAN" o "BIC" alle informazioni nei relativi campi: l'intestazione di colonna sarà inserita automaticamente dal template del sito!
 
-Compila la colonna "Intestazione" con l'intestazione del conto, se diversa dal contenuto del campo "Chi". Se disponibile, indica anche l'indirizzo dell'intestatario.
+- "Descrizione": limitare il campo eventuali informazioni aggiuntive sulla destinazione del denaro, oppure a metodi per donare che non siano bonifico o bollettino postale (ad esempio, numeri di telefono, versamenti online, consegna di persona, etc). **Assolutamente non inserire qui l'IBAN o il numero di conto corrente postale**.
 
-L'intestazione di colonna sarà inserita automaticamente dal template del sito: non preporre dunque "IBAN" o "BIC" alle informazioni nei relativi campi.
+- "Intestazione": intestazione del conto, se diversa dal contenuto del campo "Chi". Se disponibile, indica anche l'indirizzo dell'intestatario.
 
-Compila il campo IBAN come segue:
+- "IBAN": compila il campo come segue, indicando tutti gli IBAN disponibili, se più di uno. La banca d'appoggio non è fondamentale, ma inseriscila se indicata.
 
     IT01A 23456 78901 234567890123, presso Banca XY, filiale ZZ
 
-Indica tutti gli IBAN disponibili, se più di uno. La banca d'appoggio non è fondamentale, ma inseriscila se indicata.
+- "Conto Corrente Postale" e "Causale": sfruttare gli appositi campi. ANCORA NIENTE MAIUSCOLE, grazie :wink: 
 
-Indica Conto Corrente Postale e Causale negli appositi campi. ANCORA NIENTE MAIUSCOLE, grazie :wink: 
-
-**È importante che tu inserisca un link**, per garantire la verificabilità delle informazioni; meglio il sito ufficiale della raccolta, piuttosto che articoli di giornale/riviste.
-
+- "Link": **è importante che tu inserisca una fonte**, per garantire la verificabilità delle informazioni; meglio il sito ufficiale della raccolta, piuttosto che articoli di giornale/riviste.
 
 ## Informazioni tecniche
 
