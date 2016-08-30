@@ -36,7 +36,7 @@ Per evitare doppioni, una volta inserite le informazioni nel Google Sheet, segna
 
 - Non preporre "IBAN" o "BIC" alle informazioni nei relativi campi: l'intestazione di colonna sarà inserita automaticamente dal template del sito!
 
-- "Descrizione": limitare il campo eventuali informazioni aggiuntive sulla destinazione del denaro, oppure a metodi per donare che non siano bonifico o bollettino postale (ad esempio, numeri di telefono, versamenti online, consegna di persona, etc). **Assolutamente non inserire qui l'IBAN o il numero di conto corrente postale**.
+- "Descrizione": usa il campo solo per eventuali informazioni aggiuntive sulla destinazione del denaro, oppure a metodi per donare che non siano bonifico o bollettino postale (ad esempio, numeri di telefono, versamenti online, consegna di persona, etc). **Assolutamente non inserire qui l'IBAN, il numero di conto corrente postale** o altre info che hanno già una colonna dedicata.
 
 - "Intestazione": intestazione del conto, se diversa dal contenuto del campo "Chi". Se disponibile, indica anche l'indirizzo dell'intestatario.
 
