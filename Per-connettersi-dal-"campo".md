@@ -34,3 +34,5 @@ In particolare esiste un foglio Bollettino che attualmente stiamo usando per avv
 
 - [Per mappare le wifi usa questa app Android](https://play.google.com/store/apps/details?id=net.wigle.wigleandroid)
 
+- [Per segnalare usa questo bot telegram](https://telegram.me/TerremotoCentroItalia_bot)
+
