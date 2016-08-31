@@ -59,3 +59,11 @@ Può essere utile accedere ai dati in formato CSV. A seguire si possono inserire
 |RACCOLTE|https://docs.google.com/spreadsheets/d/1WL5BuoKQRM560VNctYOeDeineLeBwP7vtFlwltasASM/pub?gid=178302385&single=true&output=csv'||
 |NOTIZIE|https://docs.google.com/spreadsheets/d/1WL5BuoKQRM560VNctYOeDeineLeBwP7vtFlwltasASM/pub?gid=739713240&single=true&output=csv'||
 |FABBISOGNI|https://docs.google.com/spreadsheets/d/1WL5BuoKQRM560VNctYOeDeineLeBwP7vtFlwltasASM/pub?gid=66190431&single=true&output=cs||
+
+# Dati raccolti dal bot di segnalazione Telegram
+
+Il bot è questo [http://telegram.me/terremotocentroitalia-bot](http://telegram.me/terremotocentroitalia-bot).
+
+Raccoglie qui i dati:
+
+- [https://terremotocentroitalia.mmilesi.ml/?get-csv=true](https://terremotocentroitalia.mmilesi.ml/?get-csv=true)
