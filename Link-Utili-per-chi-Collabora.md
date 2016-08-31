@@ -41,7 +41,9 @@ https://docs.google.com/spreadsheets/d/1aGWyqv23_k5JJZ6x__VNZioL_C8FME1yIlfCUIbJ
 
 - Gruppo **Facebook**: https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia
 - nuove **issue** sul repo: http://feeds.feedburner.com/IssueDelProgettoTerremotocentroitalia
-- avvisi da **Waze** http://www.wazeitalia.it/home/events/?cat=3&feed=rss2
+- Avvisi da **Waze** http://www.wazeitalia.it/home/events/?cat=3&feed=rss2
+- Maxi Feed http://feeds.feedburner.com/TerremotoCentroItalia-RaccoltaFeedRss
+(il maxi feed è elaborato partendo dalla lista dei feed [qui dentro](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1149746747)) 
 
 ## Link all'archivio dei Tweet
 https://docs.google.com/spreadsheets/d/14tzIRMOWrppiYAnTovEHzm-6Yv3ZATmvRBN134LbnqQ/edit#gid=400689247
