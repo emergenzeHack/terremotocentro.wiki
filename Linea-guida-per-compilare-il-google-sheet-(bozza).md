@@ -4,9 +4,9 @@ Per gestire la maggior parte dei dati che trovi sul sito, usiamo [questo spreads
 
  - il bollettino (foglio `Bollettino`)
  - le raccolte fondi (foglio `Raccolte fondi`)
- - le richieste di donazioni (foglio `Fabbisogni`)
- - le raccolte "materiali" (foglio `Donazioni`)
- - gli alloggi offerti (foglio `Alloggi`)
+ - le richieste dai territori colpiti dal sisma (foglio `Fabbisogni`)
+ - le raccolte di beni di prima necessità in corso (foglio `Donazioni`)
+ - le disponibilità di alloggi e ospitalità (foglio `Alloggi`)
  - l'elenco delle vittime (foglio `Elenco vittime`)
  - la rassegna stampa (foglio `Press`)
 
@@ -18,7 +18,7 @@ Per gestire la maggior parte dei dati che trovi sul sito, usiamo [questo spreads
 
 - **Riposati**! Quello che stai facendo è importante, ma devi fare delle pause ogni tanto. Meglio staccarsi da computer per un po' e tornare ad aiutarci belli riposati.
 
-- **Sii preciso**! Più informazioni riesci a raccogliere su una particolare iniziativa e meglio è. Cerca di compilare tutte le colonne e inserisci più informazioni possibili. Aggiungere un link è importante, perché consente di andare verificare l'attendibilità delle notizie raccolte. Segui il più possibile le istruzioni riportate qui sotto, per mantenere l'uniformità dei contenuti. Usa le maiuscole responsabilmente (MAI COSÌ, solo quando la grammatica lo prescrive).
+- **Sii preciso**! Più informazioni riesci a raccogliere su una particolare iniziativa e meglio è. Cerca di compilare tutte le colonne e inserisci più informazioni possibili. Aggiungere un link è importante, perché consente di andare a verificare l'attendibilità delle notizie raccolte oltre a mantenere un immediato canale di comunicazione con la fonte. Segui il più possibile le istruzioni riportate qui sotto, per mantenere l'uniformità dei contenuti. Usa le maiuscole responsabilmente (MAI COSÌ, solo quando la grammatica lo prescrive).
 
 Grazie per la tua disponibilità! :top: :top: 
 
@@ -28,7 +28,7 @@ La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoC
 
 È pubblico, accessibile a tutti e va monitorato costantemente per non perdere di vista nessuna comunicazione importante. Per aiutarci abbiamo un [feed RSS](https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) che raccoglie tutti i post scritti.
 
-Segnala casi di *spam* o i post volutamente a taglio politico o strumentale ad altri scopi. Il post segnalato deve essere rimosso se chi amministra conferma che non è appropriato. Approva tutti gli utenti che fanno richiesta di iscrizione.
+Segnala casi di *spam* o i post volutamente a taglio politico o strumentale ad altri scopi. Il post segnalato deve essere rimosso se chi amministra / modera il gruppo conferma che non è appropriato. Approva tutti gli utenti che fanno richiesta di iscrizione.
 
 Per evitare doppioni, una volta inserite le informazioni nel Google Sheet, segnala con un commento che il post è stato preso in carico. Ad esempio, puoi scrivere: *Ok, inserito in http://terremotocentroitalia.info/donazioni/, apparirà a breve* - ricordati di cambiare il link perché si riferisca alla sezione opportuna del nostro sito.
 
