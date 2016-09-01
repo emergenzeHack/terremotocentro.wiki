@@ -1,4 +1,4 @@
-*In questa pagina trovi le informazioni utili a compilare ogni foglio e indicazioni utili a moderare le informazioni e i post nel gruppo Facebook. Stiamo ancora scrivendo questa pagina, l'issue di riferimento per contribuire è il [#93](https://github.com/emergenzeHack/terremotocentro/issues/93)*
+*In questa pagina trovi le informazioni utili a compilare ogni foglio e indicazioni utili a moderare le informazioni e i post nel gruppo Facebook. Se hai suggerimenti per migliorare questa guida, apri un issue.*
 
 Per gestire la maggior parte dei dati che trovi sul sito, usiamo [questo spreadsheet online](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888) su piattaforma Google Docs. Sono gestiti in questo modo:
 
