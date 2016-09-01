@@ -6,7 +6,7 @@ Tutti gli utenti GitHub possono creare un issue per un progetto di tipo pubblico
 - Sotto il nome del progetto fai click sul tab Issue del progetto.
 - Fai click sul bottone verde "New Issue"
 
-(!https://help.github.com/assets/images/help/issues/new_issues_button.png)
+![](https://help.github.com/assets/images/help/issues/new_issues_button.png)
 
 - Inserisci un titolo e una descrizione per il tuo issue.
 
