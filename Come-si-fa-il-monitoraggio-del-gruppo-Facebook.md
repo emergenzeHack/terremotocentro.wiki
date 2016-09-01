@@ -6,7 +6,7 @@ I volontari attivi per monitorare il gruppo ["Terremoto centro Italia"](https://
 ``ATTENZIONE``: In **bollettino** la descrizione contiene il testo che finisce in automatico su Twitter: eliminare gli elementi irrilevanti e asciugare a 100 caratteri quando possibile.
 
 ### STRUMENTI UTILI
-* [un feed rss](feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) con gli ultimi post del gruppo
+* [un feed rss](https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) con gli ultimi post del gruppo
 * un [gsheet](https://docs.google.com/spreadsheets/d/1wdFvyxysRgdVkum750RLBMuDbUwNRITZHou7gnUoIpI/edit) dove ci sono gli stessi post e dove è chiaro chi si sta occupando delle issue.
  
 ### ALTRE SEGNALAZIONI
