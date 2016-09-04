@@ -21,6 +21,9 @@ https://www.flickr.com/groups/3003557@N20/
 
 Questo gruppo verrà periodicamente svuotata e archiviata sul portale [Archive](https://archive.org/).
 
+##Archivio Documenti
+https://archive.org/details/@terremotocentroita
+
 ## Link ai task su cui si può contribuire a lavorare
 https://github.com/emergenzeHack/terremotocentro/issues
 
