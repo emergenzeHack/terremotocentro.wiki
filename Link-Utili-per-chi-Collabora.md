@@ -33,6 +33,9 @@ http://umap.openstreetmap.fr/it/map/segnalazioni-terremotocentroitalia-bot-teleg
 ## Riunioni Ordine del Giorno
 https://docs.google.com/spreadsheets/d/1aGWyqv23_k5JJZ6x__VNZioL_C8FME1yIlfCUIbJzb8/edit#gid=0
 
+## Repo Mappa Segnalazioni
+https://github.com/piersoft/terremotocentroitalia
+
 ## Repository ufficiale di jekyll utilizzato per generare il sito.
 [Jekyll](https://github.com/barryclark/jekyll-now)
 
