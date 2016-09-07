@@ -22,3 +22,7 @@ Per coordinarci usiamo un gruppo Telegram, a cui ti puoi unire [seguendo questo 
 ## Informazioni tecniche
 
 Nella sidebar a fianco trovi le istruzioni pratiche su come usare Github, creare una copia del sito sul tuo PC per contribuire allo sviluppo, e molto altro! Buon lavoro :muscle: :muscle: 
+
+## Documentazione tecnica
+
+[[Issue tracking Github]]
