@@ -10,7 +10,7 @@ Cosa è Github? È una delle più grandi piattaforme per condividere progetti e 
 Contrariamente a quanto può apparire non è solo una piattaforma per sviluppatori software, ma è un potente strumento per tutti coloro che hanno un progetto documentato e vogliono condividerlo con altri, in modo da favorirne la possibilità di riuso.
 
 ## Diventa uno sviluppatore di questo repository
-Per essere aggiunto alla lista degli sviluppatori del repository apri un issue [qui](https://github.com/TerritoriOpen/website/issues/new?title=%5Brichiesta%20iscrizione%5D) e richiedi l'accesso.
+Per essere aggiunto alla lista degli sviluppatori del repository apri un issue [qui](https://github.com/emergenzehack/terremotocentro/issues/new?title=%5Brichiesta%20iscrizione%5D) e richiedi l'accesso.
 
 ##  Aiutaci a migliorare
 
