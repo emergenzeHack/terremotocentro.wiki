@@ -40,5 +40,12 @@ per risolvere e' necessario aggiungere
 
 alla fine del file _config.yml
 
+#### Per aprire il sito da un altro computer della rete
+Se fate girare il sito su una macchina con Linux e sviluppate sotto Windows dovrete aggiungere la riga
+
+`host: 0.0.0.0`
+
+alla fine del file _config.yml. 
+in questo modo potrete aprire il sito da qualsiasi postazione connessa alla vostra rete e non solo dal localhost. Utile per testare le modifiche con cellulari, tablet o altri browser
 
 [Fonte](https://github.com/jekyll/jekyll/issues/2938)
