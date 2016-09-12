@@ -3,10 +3,12 @@
 
 ## Tramite BOT Telegram
 
-- Invio propria posizione GPS
-- Inserimento di una descrizione
-- Invio di una foto tramite "Invia Foto" oppure digitazione "Invia" per inoltrare la segnalazione senza foto
-Attendere la conferma (in caso contrario provare a rimandare la foto o la posizione GPS)
+Di seguito la procedura per segnalare tramite BOT Telegram.
+
+- Invia la posizione tramite GPS
+- Inserisci una descrizione della segnalazione
+- Invia di una foto tramite "Invia Foto" oppure digita "Invia" per inoltrare la segnalazione senza foto
+- Attendi la conferma (in caso contrario prova a rimandare la foto o la posizione GPS)
 **Il processo inizia sempre con l'invio della posizione GPS.**
 
 **Pulsanti della Tastiera del BOT**
