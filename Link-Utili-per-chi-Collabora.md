@@ -76,3 +76,6 @@ Il bot è questo [http://telegram.me/terremotocentroitalia-bot](http://telegram.
 Raccoglie qui i dati:
 
 - [https://terremotocentroitalia.mmilesi.ml/?get-csv=true](https://terremotocentroitalia.mmilesi.ml/?get-csv=true)
+
+# DATI segnalazioni in CSV
+- [csv]( https://raw.githubusercontent.com/emergenzeHack/terremotocentro/master/_data/issues.csv)
