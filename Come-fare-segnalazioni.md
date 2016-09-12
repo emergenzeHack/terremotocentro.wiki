@@ -2,6 +2,11 @@
 
 Di seguito la procedura per segnalare tramite questo [WebForm](https://terremotocentroitalia.herokuapp.com/segnalazioni/).
 
+- Selezionare tramite il pulsante relativo, il tipo di segnalazione da effettuare
+- Compilare tutti i campi noti per la segnalazione, compreso se nota la posizione per georiferirla.
+- Se presente inserire un link di riferimento
+- Se disponibile allegare una foto
+- Cliccare su Inserisci ed attendere conferma dell'avvenuta segnalazione
 
 
 ## Tramite BOT Telegram
