@@ -1,4 +1,7 @@
-## BOT Telegram
+## Tramite WebForm
+
+
+## Tramite BOT Telegram
 
 - Invio propria posizione GPS
 - Inserimento di una descrizione
