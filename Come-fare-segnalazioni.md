@@ -1,9 +1,12 @@
 ## Tramite WebForm
 
+Di seguito la procedura per segnalare tramite questo [WebForm](https://terremotocentroitalia.herokuapp.com/segnalazioni/).
+
+
 
 ## Tramite BOT Telegram
 
-Di seguito la procedura per segnalare tramite BOT Telegram.
+Di seguito la procedura per segnalare tramite questo [BOT Telegram](http://telegram.me/terremotocentroitalia_bot).
 
 - Invia la posizione tramite GPS
 - Inserisci una descrizione della segnalazione
