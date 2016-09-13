@@ -1,4 +1,4 @@
-## Tramite WebForm
+## Usare il WebForm
 
 Di seguito la procedura per segnalare tramite questo [WebForm](https://terremotocentroitalia.herokuapp.com/segnalazioni/).
 
@@ -9,9 +9,9 @@ Di seguito la procedura per segnalare tramite questo [WebForm](https://terremoto
 - Cliccare su Inserisci ed attendere conferma dell'avvenuta segnalazione
 
 
-## Tramite BOT Telegram
+## Usare il BOT Telegram
 
-Di seguito la procedura per segnalare tramite questo [BOT Telegram](http://telegram.me/terremotocentroitalia_bot).
+Di seguito la procedura per segnalare tramite questo [BOT Telegram](http://telegram.me/terremotocentroitalia_bot). La procedura è consigliata per chi vuol segnalare da campo.
 
 - Invia la posizione tramite GPS
 - Inserisci una descrizione della segnalazione
@@ -25,3 +25,16 @@ Di seguito la procedura per segnalare tramite questo [BOT Telegram](http://teleg
 - mappa -> mostra un'altra tastiera dalla quale si può visualizzare mappa odierna e totale
 - stato -> mostra il numero delle segnalazioni inoltrate dall'utente
 - info -> mostra credits
+
+## Gestione delle segnalazioni
+
+Tutta la gestione delle segnalazioni di questo progetto viene fatta negli issue di Github in [questo archivio](https://github.com/emergenzeHack/terremotocentro_segnalazioni/issues).
+
+Chi gestisce le segnalazioni deve:
+
+- Verificare ogni issue che si apre e come prima cosa cliccare sul suo titolo ed etichettarlo come "Accettato" o "Non Accettato" con le apposite label (da apporre con il campo Labels sulla destra) sulla base che la segnalazione sia da usare o no nel sistema.
+- Una volta aperto l'issue, è possibile associare una label che indichi un tag utile per referenziarlo (esempio wifi, acqua...) tramite l'apposito campo a destra Labels.
+- Una volta aperto l'issue, è possibile associare una milestone sull'urgenza della segnalazione tramite l'apposito campo a destra Milestone.
+- Una volta aperto l'issue, è possibile assegnare a qualcuno per la gestione della segnalazione tramite l'apposito campo a destra Assignes.
+- Una volta aperto l'issue può sempre essere editato e commentato.
+- Una volta aperto l'issue se non c'è più una dinamica temporale da tracciare può essere chiuso.
