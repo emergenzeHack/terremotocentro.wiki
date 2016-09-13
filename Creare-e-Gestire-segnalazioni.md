@@ -3,8 +3,8 @@
 Di seguito la procedura per segnalare tramite questo [WebForm](https://terremotocentroitalia.herokuapp.com/segnalazioni/).
 
 - Selezionare tramite il pulsante relativo, il tipo di segnalazione da effettuare
-- Compilare tutti i campi noti per la segnalazione, compreso se nota la posizione per georiferirla. Attenzione per generare l'indirizzo va trascinato il marker sulla mappa! ricordati se hai un indirizzo di mapparlo sempre!
-- Se presente inserire un link di riferimento
+- Compilare tutti i campi noti per la segnalazione, compreso se nota la posizione per georiferirla. **Attenzione per generare l'indirizzo va trascinato il marker sulla mappa! ricordati se hai un indirizzo di mapparlo sempre!**
+- Se disponibile inserire un link di riferimento
 - Se disponibile allegare una foto
 - Cliccare su Inserisci ed attendere conferma dell'avvenuta segnalazione
 
@@ -32,9 +32,9 @@ Tutta la gestione delle segnalazioni di questo progetto viene fatta negli issue 
 
 Chi gestisce le segnalazioni deve:
 
-- Verificare ogni issue che si apre e come prima cosa cliccare sul suo titolo ed etichettarlo come "Accettato" o "Non Accettato" con le apposite label (da apporre con il campo Labels sulla destra) sulla base che la segnalazione sia da usare o no nel sistema.
-- Una volta aperto l'issue, è possibile associare una label che indichi un tag utile per referenziarlo (esempio wifi, acqua...) tramite l'apposito campo a destra Labels.
-- Una volta aperto l'issue, è possibile associare una milestone sull'urgenza della segnalazione tramite l'apposito campo a destra Milestone.
+- Verificare ogni issue che si apre e come prima cosa cliccare sul suo titolo ed etichettarlo come "Accettato" o "Non Accettato" con le apposite label (da apporre con il campo Labels sulla destra) sulla base del fatto che la segnalazione sia da prendere in carico o meno nel sistema.
+- Una volta aperto l'issue e accettato, è possibile associare una label che indichi un tag utile per referenziarlo (esempio wifi, acqua...) tramite l'apposito campo a destra Labels.
+- Una volta aperto l'issue e accattato, è possibile associare una milestone sulla base dell'urgenza della segnalazione tramite l'apposito campo a destra Milestone.
 - Una volta aperto l'issue, è possibile assegnare a qualcuno per la gestione della segnalazione tramite l'apposito campo a destra Assignes.
 - Una volta aperto l'issue può sempre essere editato e commentato.
-- Una volta aperto l'issue se non c'è più una dinamica temporale da tracciare può essere chiuso.
+- Una volta aperto l'issue se si ritiene che non abbia più una dinamica temporale da tracciare può essere chiuso.
