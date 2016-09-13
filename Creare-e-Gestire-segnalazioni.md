@@ -3,7 +3,9 @@
 Di seguito la procedura per segnalare tramite questo [WebForm](https://terremotocentroitalia.herokuapp.com/segnalazioni/).
 
 - Selezionare tramite il pulsante relativo, il tipo di segnalazione da effettuare
-- Compilare tutti i campi noti per la segnalazione, compreso se nota la posizione per georiferirla. **Attenzione per generare l'indirizzo va trascinato il marker sulla mappa! ricordati se hai un indirizzo di mapparlo sempre!**
+- Compilare tutti i campi noti per la segnalazione, compreso se nota la posizione per georiferirla. 
+- **Attenzione per generare l'indirizzo va trascinato il marker sulla mappa! ricordati se hai un indirizzo di mapparlo sempre!**
+- Se non si conosce esattamente l'indirizzo della segnalazione, ma solo il Comune o il paese indicare nella descrizione che l'indirizzo non è noto e spostare il marker sulla mappa sul centro del paese in questione.
 - Se disponibile inserire un link di riferimento
 - Se disponibile allegare una foto
 - Cliccare su Inserisci ed attendere conferma dell'avvenuta segnalazione
@@ -24,11 +26,11 @@ Di seguito la procedura per segnalare tramite questo [BOT Telegram](http://teleg
 - segnala -> spiega come inoltrare una segnalazone (il processo parte inviando la posizione GPS)
 - mappa -> mostra un'altra tastiera dalla quale si può visualizzare mappa odierna e totale
 - stato -> mostra il numero delle segnalazioni inoltrate dall'utente
-- info -> mostra credits
+- info -> mostra crediti e note legali
 
 ## Gestione delle segnalazioni
 
-Tutta la gestione delle segnalazioni di questo progetto viene fatta negli issue di Github in [questo archivio](https://github.com/emergenzeHack/terremotocentro_segnalazioni/issues).
+Tutta la gestione delle segnalazioni di questo progetto verrà fatta negli issue di Github in [questo archivio](https://github.com/emergenzeHack/terremotocentro_segnalazioni/issues).
 
 Chi gestisce le segnalazioni deve:
 
