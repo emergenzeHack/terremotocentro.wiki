@@ -3,7 +3,7 @@
 Di seguito la procedura per segnalare tramite questo [WebForm](https://terremotocentroitalia.herokuapp.com/segnalazioni/).
 
 - Selezionare tramite il pulsante relativo, il tipo di segnalazione da effettuare
-- Compilare tutti i campi noti per la segnalazione, compreso se nota la posizione per georiferirla.
+- Compilare tutti i campi noti per la segnalazione, compreso se nota la posizione per georiferirla. Attenzione per generare l'indirizzo va trascinato il marker sulla mappa! ricordati se hai un indirizzo di mapparlo sempre!
 - Se presente inserire un link di riferimento
 - Se disponibile allegare una foto
 - Cliccare su Inserisci ed attendere conferma dell'avvenuta segnalazione
