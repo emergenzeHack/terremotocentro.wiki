@@ -38,5 +38,15 @@ Chi gestisce le segnalazioni deve:
 - Una volta aperto l'issue e accettato, è possibile associare una label che indichi un tag utile per referenziarlo (esempio wifi, acqua...) tramite l'apposito campo a destra Labels.
 - Una volta aperto l'issue e accattato, è possibile associare una milestone sulla base dell'urgenza della segnalazione tramite l'apposito campo a destra Milestone.
 - Una volta aperto l'issue, è possibile assegnare a qualcuno per la gestione della segnalazione tramite l'apposito campo a destra Assignes.
-- Una volta aperto l'issue può sempre essere editato e commentato.
 - Una volta aperto l'issue se si ritiene che non abbia più una dinamica temporale da tracciare può essere chiuso.
+- Una volta aperto l'issue può sempre essere editato e commentato. Ad esempio se ci si è scordati di inserire un campo si può far click sulla matita in alto a destra sull'issue ed editare il campo sbagliato.
+
+Se ci si dimentica di georiferire l'informazione i campi lat e lon (cioè le coordinate) dentro il testo dell'issue appariranno vuoti. Per trovare queste coordinate è possibile usare [questa mappa](https://nominatim.openstreetmap.org) cercare il nome del paese, comune o indirizzo di interesse e copiare in alto a destra i valori numerici di lat e lon all'interno dell'issue nei campi corrispondenti in modo che risulti ad esempio cosi:
+
+lat: 42.839213
+lon: 13.331344
+
+
+
+
+
