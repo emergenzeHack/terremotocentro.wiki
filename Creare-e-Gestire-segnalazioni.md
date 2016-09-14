@@ -43,8 +43,8 @@ Chi gestisce le segnalazioni deve:
 
 **Se ci si dimentica di georiferire l'informazione**  si noterà all'interno dell'issue relativo che i campi lat e lon (cioè le coordinate geografiche) appariranno vuoti. Per trovare queste coordinate è possibile usare [questa mappa](https://nominatim.openstreetmap.org) cercare il nome del paese, comune o indirizzo di interesse e copiare in alto a destra i valori numerici di lat e lon (che compaiono come identificati come "map center: 42.63289,13.28937" dove il primo valore è la lat e il secondo la lon) all'interno dell'issue nei campi corrispondenti in modo che risulti ad esempio cosi:
 
-- lat: 42.63289
-- lon: 13.28937
+- lat: '42.63289'
+- lon: '13.28937'
 
 
 
