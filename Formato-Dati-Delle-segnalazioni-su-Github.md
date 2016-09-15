@@ -1,5 +1,3 @@
-# Issue tracking su GitHub
-
 Tutte le informazioni relative alle issue sono caricate su github.
 
 Possiamo dividere le informazioni in:
