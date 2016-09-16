@@ -32,17 +32,17 @@ Di seguito la procedura per segnalare tramite questo [BOT Telegram](http://teleg
 
 Una segnalazione può essere creata anche direttamente aprendo un issue su [questo repository](https://github.com/emergenzeHack/terremotocentro_segnalazioni/issues) di Github. Il suo formato però dovrà avere questa struttura (per esempio sotto riporto un alloggio):
 
-<pre><yamldata>
-tel: '0541 346177 Laura'
-email: ''
-descrizione: 'Hotel Jole di San Mauro Mare FC, mette a disposizione dai prossimi giorni le camere disponibili per ospitare le persone che sono state costrette a lasciare le proprie abitazioni a causa del sisma del centro Italia. Via Marina 17 San Mauro Mare FC'
-indirizzo: 'Viale Marina, San Mauro Pascoli, FC, Emilia-Romagna, 47030, Italia'
-lat: '44.1631101'
-lon: '12.4466459'
-link: 'https://m.facebook.com/laurella.cruiser?refid=0&fref=ts'
-immagine: ''
-data: 16/09/2016
-</yamldata></pre>
+    <pre><yamldata>
+    tel: '0541 346177 Laura'
+    email: ''
+    descrizione: 'Hotel Jole di San Mauro Mare FC, mette a disposizione dai prossimi giorni le camere disponibili   per ospitare le persone che sono state costrette a lasciare le proprie abitazioni a causa del sisma del centro Italia. Via Marina 17 San Mauro Mare FC'
+    indirizzo: 'Viale Marina, San Mauro Pascoli, FC, Emilia-Romagna, 47030, Italia'
+    lat: '44.1631101'
+    lon: '12.4466459'
+    link: 'https://m.facebook.com/laurella.cruiser?refid=0&fref=ts'
+    immagine: ''
+    data: 16/09/2016
+    </yamldata></pre>
 
 E' necessario quindi mantenere i due tag iniziale e finale, tutti i tag che identificano il tipo di informazione da memorizzare, attenzione alle '' e agli spazi tra i : e la prima '.
 
