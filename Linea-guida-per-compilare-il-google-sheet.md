@@ -1,18 +1,9 @@
-**ATTENZIONE IL GOOGLE SHEET NON E' PIU' USATO**
-
 *In questa pagina trovi le informazioni utili a compilare ogni foglio e indicazioni utili a moderare le informazioni e i post nel gruppo Facebook. Se hai suggerimenti per migliorare questa guida, apri un issue.*
 
-Per gestire la maggior parte dei dati che trovi sul sito, usiamo [questo spreadsheet online](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888) su piattaforma Google Docs. Sono gestiti in questo modo:
+Per gestire alcune informazioni che trovi sul sito, usiamo [questo spreadsheet online](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888) su piattaforma Google Docs. I fogli che devi usare di questo foglio sono :
 
- - il bollettino (foglio `Bollettino`)
- - le raccolte fondi (foglio `Raccolte fondi`)
- - le richieste dai territori colpiti dal sisma (foglio `Fabbisogni`)
- - le raccolte di beni di prima necessità in corso (foglio `Donazioni`)
- - le disponibilità di alloggi e ospitalità (foglio `Alloggi`)
  - l'elenco delle vittime (foglio `Elenco vittime`)
  - la rassegna stampa (foglio `Press`)
-
-*(`TODO`: dimentico qualcosa?)*
 
 ## Per contribuire al meglio
 
@@ -20,13 +11,11 @@ Per gestire la maggior parte dei dati che trovi sul sito, usiamo [questo spreads
 
 - **Riposati**! Quello che stai facendo è importante, ma devi fare delle pause ogni tanto. Meglio staccarsi da computer per un po' e tornare ad aiutarci belli riposati.
 
-- **Sii preciso**! Più informazioni riesci a raccogliere su una particolare iniziativa e meglio è. Cerca di compilare tutte le colonne e inserisci più informazioni possibili. Aggiungere un link è importante, perché consente di andare a verificare l'attendibilità delle notizie raccolte oltre a mantenere un immediato canale di comunicazione con la fonte. Segui il più possibile le istruzioni riportate qui sotto, per mantenere l'uniformità dei contenuti. Usa le maiuscole responsabilmente (MAI COSÌ, solo quando la grammatica lo prescrive).
-
 Grazie per la tua disponibilità! :top: :top: 
 
 ## Il gruppo Facebook
 
-La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoCentroItalia"](https://www.facebook.com/groups/1758670357733881/). L'issue relativo è il [#43](https://github.com/emergenzeHack/terremotocentro/issues/43).
+La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoCentroItalia"](https://www.facebook.com/groups/1758670357733881/). 
 
 È pubblico, accessibile a tutti e va monitorato costantemente per non perdere di vista nessuna comunicazione importante. Per aiutarci abbiamo un [feed RSS](https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) che raccoglie tutti i post scritti.
 
