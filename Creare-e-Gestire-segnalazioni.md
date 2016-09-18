@@ -45,6 +45,7 @@ Una segnalazione può essere creata anche direttamente aprendo un issue su [ques
     </yamldata></pre>
 
 E' necessario quindi mantenere i due tag iniziale e finale, tutti i tag che identificano il tipo di informazione da memorizzare, attenzione alle '' e agli spazi tra i : e la prima '.
+__Nota bene__. Quando s'incolla un testo nel campo 'descrizione' se ci sono degli apostrofi vengono inserite in automatico virglette singole dopo ogni apostrofo (es. L''associazione), perché tutto funzioni è necessario lasciarle! (Comunque sul sito questi apostrofi doppi non si vedono ;).
 
 ## Gestione delle segnalazioni
 
