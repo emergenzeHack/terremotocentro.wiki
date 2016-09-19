@@ -36,6 +36,9 @@ https://docs.google.com/spreadsheets/d/1aGWyqv23_k5JJZ6x__VNZioL_C8FME1yIlfCUIbJ
 ## Repo Mappa Segnalazioni
 https://github.com/piersoft/terremotocentroitalia
 
+## Mappa dei flussi dati
+https://bubbl.us/?s=7177445#MzYwNDQ5Mi83MTc3NDQ1LzhjNTk2Y2UwYTMxOTUwNWIzOGQ3MmQ1OWI5NGI2YzNj?X
+
 ## Repository ufficiale di jekyll utilizzato per generare il sito.
 [Jekyll](https://github.com/barryclark/jekyll-now)
 
