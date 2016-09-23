@@ -23,8 +23,8 @@ dove il testo viene inserito come didascalia e testo alternativo della figura. L
 
 Liste numerate e non possono essere semplicemente create utilizzando un simbolo – o * per ogni oggetto della lista.
 
-** Se state scrivendo un post della categoria "storie" ed aggiungete il tag
+Se state scrivendo un post della categoria "storie" ed aggiungete il tag
 
     crosseverything_to_medium: true
 
-nell'intestazione pubblicherete la storia anche sul profilo Medium ** 
+nell'intestazione pubblicherete la storia anche sul profilo Medium
