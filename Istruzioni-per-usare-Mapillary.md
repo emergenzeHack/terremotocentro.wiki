@@ -2,7 +2,7 @@
 
 [Mapillary](http://www.mapillary.com/map) è un ottimo strumento per produrre percorsi in foto del tuo territorio con licenza di tipo opendata. Di seguito le istruzioni per usarlo. Puoi facilmente contribuire a fotografare il tuo territorio in questo modo con uno smartphone con GPS e fotocamera o una macchina fotografica connessa ad un GPS.
 
-Questo post è la traduzione della pagina ufficiale di istruzioni che trovi sul sito di Mapillary. Altre semplici slide per usare Mapillary le trovate anche [qui](https://drive.google.com/file/d/0By1AAPpLHFnLemYxal9BVWNhYjg/view?usp=sharing).
+Questo post è derivato dalla pagina ufficiale di istruzioni che trovi sul sito di Mapillary. Altre semplici slide per usare Mapillary le trovate anche [qui](https://drive.google.com/file/d/0By1AAPpLHFnLemYxal9BVWNhYjg/view?usp=sharing).
 
 **Come Scattare Foto**
 
