@@ -1,5 +1,3 @@
-# Istruzioni per usare Mapillary
-
 ![mapillary](http://pratosmart.teo-soft.com/wp-content/uploads/2016/02/mapillary.jpg)
 
 [Mapillary](http://www.mapillary.com/map) è un ottimo strumento per produrre percorsi in foto del tuo territorio con licenza di tipo opendata. Di seguito le istruzioni per usarlo. Puoi facilmente contribuire a fotografare il tuo territorio in questo modo con uno smartphone con GPS e fotocamera o una macchina fotografica connessa ad un GPS.
