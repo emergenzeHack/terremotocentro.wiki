@@ -1,10 +1,10 @@
 # Istruzioni per usare Mapillary
 
-![mapillary][1]
+![mapillary][http://pratosmart.teo-soft.com/wp-content/uploads/2016/02/mapillary.jpg]
 
-[Mapillary][2] è un ottimo strumento per produrre percorsi in foto del tuo territorio con licenza di tipo opendata. Di seguito le istruzioni per usarlo. Puoi facilmente contribuire a fotografare il tuo territorio in questo modo con uno smartphone con GPS e fotocamera o una macchina fotografica connessa ad un GPS.
+[Mapillary][http://www.mapillary.com/map] è un ottimo strumento per produrre percorsi in foto del tuo territorio con licenza di tipo opendata. Di seguito le istruzioni per usarlo. Puoi facilmente contribuire a fotografare il tuo territorio in questo modo con uno smartphone con GPS e fotocamera o una macchina fotografica connessa ad un GPS.
 
-Questo post è la traduzione della pagina ufficiale di istruzioni che trovi sul sito di Mapillary  . Altre semplici slide per usare Mapillary le trovate anche [qui][3].
+Questo post è la traduzione della pagina ufficiale di istruzioni che trovi sul sito di Mapillary. Altre semplici slide per usare Mapillary le trovate anche [qui][https://drive.google.com/file/d/0By1AAPpLHFnLemYxal9BVWNhYjg/view?usp=sharing].
 
 **Come Scattare Foto**
 
@@ -20,7 +20,7 @@ Cerca sempre di avere una visuale libera per :
 * visuale del posto (tutto ciò che si può notare e di interesse di un luogo)
 * piazze, parchi e spazi aperti
 
-Spesso, scattare foto della strada nella direzione in cui ti stai muovendo è la miglior visuale. In alcuni casi scattare foto nella direzione opposta può essere interessante. decidi tu. Non ci sono limiti al livello di dettaglio, puoi scattare quante foto vuoi.
+Spesso, scattare foto della strada nella direzione in cui ti stai muovendo è la miglior visuale. In alcuni casi scattare foto nella direzione opposta può essere interessante. Decidi tu. Non ci sono limiti al livello di dettaglio, puoi scattare quante foto vuoi.
 
 **Cosa non fotografare**
 
@@ -37,19 +37,15 @@ Mapillary si riserva il dirittto di rimuovere contenuti non accettati. Perfavore
 
 **Esempi**
 
-Qui trovate alcuni buoni esempi di "[camminata usando la modalità a scatto singolo][4]", "[pedalata con scatto in sequenza][5]", "[scatto da un'auto usando la modalità sequenza][6]". 
+Qui trovate alcuni buoni esempi di "[camminata usando la modalità a scatto singolo][http://mapillary.com/#/map/im/s3zPV0AiZKs-43GRnwuL9w]", "[pedalata con scatto in sequenza][http://mapillary.com/#/map/im/z3eE2OkglGlX7S4ywtIkkw]", "[scatto da un'auto usando la modalità sequenza][http://mapillary.com/#/map/im/Ay_Pi3UVREWrFGCpvPMtgw]". 
 
-Strade
 
-![image 3][7]
 
-Percorsi ciclabili e pedonali
+![Strade][http://pratosmart.teo-soft.com/wp-content/uploads/2016/02/image-3.png]
 
-![image][8]
+![Percorsi ciclabili e pedonali][http://pratosmart.teo-soft.com/wp-content/uploads/2016/02/image-5.png]
 
-Vista frontale di ingressi ed edifici
-
-![image \(2\)][9]     
+![Vista frontale di ingressi ed edifici](http://pratosmart.teo-soft.com/wp-content/uploads/2016/02/image-2-1.png)     
 
 **Pianificazione**
 
