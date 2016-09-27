@@ -28,3 +28,5 @@ A livello di canali per registrare le informazioni abbiamo
 
 - [Per segnalare usa questo bot telegram](https://telegram.me/TerremotoCentroItalia_bot) oppure [questo repo Github](https://github.com/emergenzeHack/terremotocentro_segnalazioni/issues)
 
+- [Per fotografare i territori e creare uno streetview usa [Mapillary](https://github.com/emergenzeHack/terremotocentro/wiki/Istruzioni-per-usare-Mapillary)
+
