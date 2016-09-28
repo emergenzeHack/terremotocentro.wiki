@@ -4,4 +4,8 @@ Tutto il materiale del progetto segue questa politica di archiviazione. Ogni var
 
 2. Dati Spaziali sono archiviati su [questo repository github](https://github.com/emergenzeHack/terremotocentro_geodata)
 
-3. Foto e Video vengono archiviati su Flickr in [questa cartella](https://www.flickr.com/groups/3003557@N20/) e successivamente in modo automatico su [archive.org] (https://archive.org/index.php).
+3. Foto e Video vengono archiviati su Flickr in [questa cartella](https://www.flickr.com/groups/3003557@N20/) 
+
+4. Documenti sono archiviati su [archive.org] (https://archive.org/index.php)
+
+5. Le segnalazioni sono archiviate su [questo repository github](https://github.com/emergenzeHack/terremotocentro_segnalazioni/issues)
