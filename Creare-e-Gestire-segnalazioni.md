@@ -66,6 +66,7 @@ Chi gestisce le segnalazioni deve:
 - lat: '42.63289'
 - lon: '13.28937'
 
+
 **Gestione delle segnalazioni da FB**
 
 - Il primo che vede la segnalazione chiede l'amicizia al segnalatore; 
