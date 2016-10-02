@@ -1,5 +1,3 @@
-## Il gruppo Facebook
-
 La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoCentroItalia"](https://www.facebook.com/groups/1758670357733881/). 
 
 È pubblico, accessibile a tutti e va monitorato costantemente per non perdere di vista nessuna comunicazione importante. Per aiutarci abbiamo un [feed RSS](https://feeds.feedburner.com/GruppoFacebookTerremotocentroitalia) che raccoglie tutti i post scritti.
