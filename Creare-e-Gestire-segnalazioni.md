@@ -66,17 +66,17 @@ Chi gestisce le segnalazioni deve:
 - lat: '42.63289'
 - lon: '13.28937'
 
---> Gestione delle segnalazioni da FB
+**Gestione delle segnalazioni da FB**
 
-1) Il primo che vede la segnalazione chiede l'amicizia al segnalatore; 
-2) Informa gruppo TCI - Media Team per capire chi ha più tempo per gestire il sensore; 
-3) Chi ha tempo desk apre issue;
-4) Si informa chi è sul campo della segnalazione;
-5) Appena ricevuti contatti si chiama il sensore per spiegare progetto;
-6) Chiediamo disponibilità per eventuale incontro dal vivo;
-7) Concordiamo con chi è sul campo incontro dal vivo;
-8) Aggiorniamo mappa contatti/sensori;
-9) Aggiorniamo issue con quanto fatto.
+- Il primo che vede la segnalazione chiede l'amicizia al segnalatore; 
+- Informa gruppo TCI - Media Team per capire chi ha più tempo per gestire il sensore; 
+- Chi ha tempo desk apre issue;
+- Si informa chi è sul campo della segnalazione;
+- Appena ricevuti contatti si chiama il sensore per spiegare progetto;
+- Chiediamo disponibilità per eventuale incontro dal vivo;
+- Concordiamo con chi è sul campo incontro dal vivo;
+- Aggiorniamo mappa contatti/sensori;
+- Aggiorniamo issue con quanto fatto.
 
 ## Formato dati delle segnalazioni Github
 
