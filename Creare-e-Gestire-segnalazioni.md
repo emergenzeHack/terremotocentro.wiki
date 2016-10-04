@@ -72,7 +72,7 @@ Chi gestisce le segnalazioni deve:
 - Il primo che vede la segnalazione chiede l'amicizia al segnalatore; 
 - Informa gruppo TCI - Media Team per capire chi ha più tempo per gestire il sensore; 
 - Chi ha tempo desk apre issue;
-- Si informa chi è sul campo della segnalazione;
+- Si informa chi è sul campo della segnalazione: [link](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=2097001070) presenze field;
 - Appena ricevuti contatti si chiama il sensore per spiegare progetto;
 - Chiediamo disponibilità per eventuale incontro dal vivo;
 - Concordiamo con chi è sul campo incontro dal vivo;
