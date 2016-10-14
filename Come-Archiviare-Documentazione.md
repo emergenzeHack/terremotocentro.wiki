@@ -4,7 +4,7 @@ La collezione archive dei documenti è a questo link https://archive.org/details
 
 La collezione ha rispetto ad un account una serie di vantaggi come ad esempio la possibilità di gestire tutto con multiutenza e editing di alcuni metadati.
 
-Se vuoi diventare contributore della collezione devi iscriverti ad archive e comunicare a noi l' indirizzo mail del tuo account.
+Se vuoi diventare contributore della collezione devi iscriverti ad archive e comunicare a noi l' indirizzo mail del tuo account (puoi farlo aprendo un issue su Github).
 
 Ogni documento che si inserisce su archive va specificato che è parte della collezione terremotocentroitalia nel relativo campo "collection" dei metadati del documento.
 
