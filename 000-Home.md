@@ -21,7 +21,3 @@ Grazie, aspettiamo il tuo aiuto!
 ## Strumenti per le comunicazioni interne
 
 Per coordinarci usiamo un gruppo Telegram, a cui ti puoi unire [seguendo questo link](https://telegram.me/joinchat/BgW6eEBsI3rLKsJk9L7FJg). Non essere timido, fai tutte le domande che hai in mente!
-
-## Documentazione tecnica
-
-[[Issue tracking Github]]
