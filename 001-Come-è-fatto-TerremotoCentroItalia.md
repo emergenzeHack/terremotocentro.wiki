@@ -33,16 +33,16 @@ Da queste porte si attinge continuamente per prelevare contenuti (di norma scrit
 
 ### Infrastruttura
 
-Tutto il progetto TCI si basa su [Github](http://www.github.com) una grande piattaforma di sviluppo condiviso. [Qui]() trovi una breve guida all'uso di Github. L'iscrizione è gratuita.
+Tutto il progetto TCI si basa su [Github](http://www.github.com) una grande piattaforma di sviluppo condiviso. [Qui](https://github.com/emergenzeHack/terremotocentro/wiki/002-Come-si-usa-Github) trovi una breve guida all'uso di Github. L'iscrizione è gratuita.
 
-In Github è stato creato un ["repository centrale"] il quale contiene i dati ed [il sito web[.
+In Github è stato creato un ["repository centrale"](https://github.com/emergenzeHack/terremotocentro) il quale contiene i dati ed [il sito web](http://www.terremotocentroitalia.info).
 
 ### Dati
-I dati sono contenuti nella cartella [_data del repository centrale] e sono costituiti da
+I dati sono contenuti nella cartella [_data del repository centrale](https://github.com/emergenzeHack/terremotocentro/tree/master/_data) e sono costituiti da
 
-- Segnalazioni: sono tutti i dati relativi alle segnalazioni processate dal sistema TCI. Provengono da un [repository Github] dedicato alla sola gestione delle segnalazioni nel quale ogni segnalazione viene registrata come [ISSUE Github], ovvero come fosse un "bug di sistema". Tali issue sono esportati come dati in un file CSV tramite [questo] script.  Le segnalazioni (dato che di fatto sono ISSUE) possono avere uno stato Aperto o Chiuso a seconda che siano in corso oppure ormai passate nel tempo. Si dividono in queste principali categorie ......
-- Vittime
-- Press
+- Segnalazioni: sono tutti i dati relativi alle segnalazioni processate dal sistema TCI. Provengono da un [repository Github](https://github.com/emergenzeHack/terremotocentro_segnalazioni) dedicato alla sola gestione delle segnalazioni nel quale ogni segnalazione viene registrata come **ISSUE Github**, ovvero come fosse un "bug di sistema". Tali issue sono esportati come dati in un file CSV tramite [questo](https://github.com/emergenzeHack/terremotocentro/blob/master/scripts/github2CSV.py) script.  Le segnalazioni (dato che di fatto sono ISSUE) possono avere uno stato Aperto o Chiuso a seconda che siano in corso oppure ormai passate nel tempo. Si dividono in queste principali categorie: **Richieste di aiuto, Donazioni, Alloggi, Raccolte Fondi, Notizie, Contatti**.
+- Vittime: sono i nominativi delle vittime del terremoto. Aggiornati [in questo modo](https://github.com/emergenzeHack/terremotocentro/wiki/006-Aggiornare-Lista-Press-e-Vittime)
+- Press sono le comunicazioni uscite sulla stampa del progetto. Aggiornati [in questo modo](https://github.com/emergenzeHack/terremotocentro/wiki/006-Aggiornare-Lista-Press-e-Vittime)
 
 ### Sito Web
 Il nostro sito è costruito tramite [Jekyll]. [Qui] trovi una guida su come usare Jekyll per fare un sito. E' uno strumento opensource molto comodo per creare siti web statici e si integra perfettamente con Github. Abbiamo scelto un tema che si basa su [Bootstrap] in modo da poter usare oltre che HTML anche JS e CSS ed avere gratis le funzionalità responsive.
@@ -57,5 +57,4 @@ Descrizione di quali son le
 Descrizione delle Competenze e team
 
 ### Repository
-
-	Elenco link dei repository dei dati e del codice sorgente
+Elenco link dei repository dei dati e del codice sorgente
