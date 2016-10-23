@@ -49,9 +49,17 @@ Il nostro sito è costruito tramite [Jekyll]. [Qui] trovi una guida su come usar
 
 Ogni aggiornamento del sito web viene pubblicato sul sito tramite una pubblicazione del repository centrale su [Gitlab], un'altra piattaforma che consente la pubblicazione di applicazioni web. Iscrivendosi a Gitlab e creando una nuova app ti verrà chiesto se vuoi collegarti ad uno dei tuoi repository Github ed aggiornare la applicazione ad ogni aggiornamento del sito web.
 
+### Team e Competenze
+TCI è un progetto che opera principalmente su questi fronti. Per ogni progetto c'è necessità di specifiche competenze raggruppate in team. Le competenze di TCI principalmente sono: programmatori HTML/JS/CSS, programmatori PHP, programmatori Python, programmatori Ruby, social media manager,  giornalisti, archivisti, data manager, geodata manager, attivismo sul campo in situazioni di emergenza, processi di trasparenza e opendata.
+- ***Sito Web*** : sviluppato da chi lavora sul repository del sito web di TCI
+- ***Servizi e Tecnologie*** : sviluppato da chi lavora a tutti i canali di comunicazione e tecnologie accessorie
+- ***Social Media*** : sviluppato da chi monitora e usa i social media per ricavare informazioni
+- ***Dal Campo*** :  sviluppato da chi opera sul campo per divulgare TCI (sempre in connessione con chi opera in backoffice)
+- ***Trasparenza*** : sviluppato da chi opera per il processo di monitoraggio della ricostruzione post-terremoto
+- ***Coordinamento*** :  sviluppato per coordinare assieme i vari gruppi in modo da mantenere tutti allineati sugli obiettivi comuni.
+
 ### Porte
 Tutti i canali di comunicazione in termini di porte di ingresso e di uscita sono sintetizzati [in questa mappa](https://bubbl.us/?s=7177445#MzYwNDQ5Mi83MTc3NDQ1LzhjNTk2Y2UwYTMxOTUwNWIzOGQ3MmQ1OWI5NGI2YzNj?X).
-
 
 ### Repository
 Di seguito tutti i repository che usiamo su Github al fine di orientarsi meglio. Ogni contributo è ben accetto ma per favore lavora in modo collaborativo forkando e facendo pull request su questi repository. E per ogni miglioramento apri prima un issue di discussione!
