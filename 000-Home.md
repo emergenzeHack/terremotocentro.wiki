@@ -4,12 +4,9 @@ Il progetto è completamente aperto e chiunque può dare il suo contributo segue
 
 ## Il sito
 
-Il [nostro sito](http://www.terremotocentroitalia.info) è creato con [Github](http://www.github.com). 
+Il [nostro sito](http://www.terremotocentroitalia.info) è creato con [Github](http://www.github.com).
 
-Cosa è Github? È una delle più grandi piattaforme per condividere progetti e sviluppare assieme! 
-Contrariamente a quanto può apparire non è solo una piattaforma per sviluppatori software, ma è un potente strumento per tutti coloro che hanno un progetto documentato e vogliono condividerlo con altri, in modo da favorirne la possibilità di riuso.
-
-## Diventa uno sviluppatore di questo repository
+## Diventa un contributore
 Per essere aggiunto alla lista degli sviluppatori del repository apri un issue [qui](https://github.com/emergenzehack/terremotocentro/issues/new?title=%5Brichiesta%20iscrizione%5D) e richiedi l'accesso.
 
 ##  Aiutaci a migliorare
@@ -21,3 +18,6 @@ Grazie, aspettiamo il tuo aiuto!
 ## Strumenti per le comunicazioni interne
 
 Per coordinarci usiamo un gruppo Telegram, a cui ti puoi unire [seguendo questo link](https://telegram.me/joinchat/BgW6eEBsI3rLKsJk9L7FJg). Non essere timido, fai tutte le domande che hai in mente!
+
+## Riuso
+TerremotoCentroItalia è un progetto opensource composto da varie applicazioni integrate. Questo WIKI consente di capire come è strutturato il progetto e come poterlo riusare. TerremotoCentroItalia è concesso con licenza Creative Commons Attribuzione 3.0 (CC BY) il cui testo è disponibile [a questo indirizzo](https://creativecommons.org/licenses/by/3.0/it/). Ove non diversamente specificato (ad esempio nei repository del codice sorgente) ti chiediamo se riusi parte del nostro progetto di rispettare i criteri di questa licenza.
