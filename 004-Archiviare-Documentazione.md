@@ -1,3 +1,16 @@
+La documentazione generata a valle dell'evento verrà archiviata nell'[account di Terremotocentro su Archive.org](https://archive.org/details/@terremotocentroita).
+
+La collezione archive dei documenti è a questo link https://archive.org/details/terremotocentroitalia
+
+La collezione ha rispetto ad un account una serie di vantaggi come ad esempio la possibilità di gestire tutto con multiutenza e editing di alcuni metadati.
+
+Se vuoi diventare contributore della collezione devi iscriverti ad archive e comunicare a noi l' indirizzo mail del tuo account (puoi farlo aprendo un issue su Github).
+
+Ogni documento che si inserisce su archive va specificato che è parte della collezione terremotocentroitalia nel relativo campo "collection" dei metadati del documento.
+
+In data 20 ottobre 2016 in https://archive.org/details/@terremotocentroita e nella collezione relativa, in relazione all'albo pretorio di Amatrice, sono stati caricati tutti gli atti validi dell'Albo pretorio provvisorio, post sisma, mentre sono stati visionati oltre 1000 atti da Albo pretorio storico dal gennaio 2012 ad agosto 2015, estraendo ed inserendo oltre 100 documenti attinenti a Opere pubbliche (non sono censiti gli interventi stradali, anche se risulteranno dai Piani Triennali Opere Pubbliche), a protezione civile e a programmazione generale, esiste un file repertorio (0000AAAA_YYYY-DD-MM_hh-mm_NOMEFILE.ext grazie) con tutti i pagamenti effettuati dalla Regione Lazio in materia di Opere pubbiche verso il Comune di Amatrice, tratte da Lazio Open Spesa, è da censire l'albo pretorio della Provincia di Rieti, sono presenti anche gli atti del Comune di Accumoli (pre e post terremoto), e si è iniziato ad archiviare anche gli atti post terremoto del Comune di Montegallo e di Arquata del Tronto, chiunque può provare a prendersi carico degli albi pretori dei 62 Comuni colpiti dal sisma e interessati alla ricostruzione, per inserirne i dati in ARCHIVE, ti supporteremo!
+
+
 In Giappone l’arte millenaria del Kintsugi consiste nel trasformare un oggetto “rotto” in qualcosa di nuovo e prezioso. Piuttosto che minimizzare la “ferita” dell’oggetto, e le sue linee di frattura, cercando di renderle invisibili, l’arte del Kintsugi rende tali fratture evidenti e preziose.
 
 Il terremoto ha reso visibili fragilità nascoste, non solo in termini di costruzioni private ed edifici pubblici, incapaci di resistere all’onda d’urto sotterranea, ma soprattutto  abbiamo visto le fragilità di amministrazioni che a vari livelli, vivono un’alienazione profonda rispetto ai risultati del loro agire,  delle loro responsabilità, dove il significato delle parole, adeguamento sismico e miglioramento sismico, sembrano perdere specificità.
@@ -23,7 +36,7 @@ In particolare, la pubblicazione dei dati in possesso delle pubbliche amministra
 assicurare la conoscenza dei servizi resi, le caratteristiche quantitative e qualitative, nonché le modalità di erogazione;
 prevenire fenomeni corruttivi e promuovere l’integrità;
 sottoporre al controllo diffuso ogni fase del ciclo di gestione della performance per consentirne il miglioramento.
-Chiunque può esercitare il diritto a conoscere, usare e riutilizzare in modo gratuito i dati oggetto di pubblicazione obbligatoria (art. 7).  
+Chiunque può esercitare il diritto a conoscere, usare e riutilizzare in modo gratuito i dati oggetto di pubblicazione obbligatoria (art. 7).
 
 ma allora  vediamo in concreto come approcciarci ad un Albo pretorio online:
 
@@ -51,7 +64,7 @@ https://archive.org/details/terremotocentroitalia&tab=collection
 
 dicevo, #terremotocentroitalia vuole raccogliere tutta la documentazione pubblica riguardante il sisma e i luoghi del sisma, non solo quella attuale e futura, ma anche rintracciare tutti gli atti pregressi riguardanti finanziamenti di opere pubbliche che hanno subito crolli, come ad esempio la scuola di Amatrice,
 
-https://archive.org/details/DELIBERAGIUNTAN142 , INAUGURAZIONE SCUOLA ROMOLO CAPRANICA;                                                                      
+https://archive.org/details/DELIBERAGIUNTAN142 , INAUGURAZIONE SCUOLA ROMOLO CAPRANICA;
 
 questo archivio ci permette non solo di collezionare documenti:
 
@@ -71,7 +84,7 @@ che testimoniano il percorso della ricostruzione.
 
 E’ interessante come il Comune di Amatrice dopo un mese dal terremoto ha individuato l’elenco delle opere pubbliche necessarie per una ricostruzione:
 
-https://docs.google.com/spreadsheets/d/12HK_aH5m7As8FBG30aPPvQ1uiYhP7zrGBsgI4XO1T6s/edit?usp=sharing     
+https://docs.google.com/spreadsheets/d/12HK_aH5m7As8FBG30aPPvQ1uiYhP7zrGBsgI4XO1T6s/edit?usp=sharing
 
 con lo slogan Adotta un’opera, http://www.comune.amatrice.rieti.it/adotta-unopera/      ha avviato una raccolta fondi contrassegnata da un proprio obbligo di informazione e trasparenza nei confronti di ogni singolo donatore.
 
