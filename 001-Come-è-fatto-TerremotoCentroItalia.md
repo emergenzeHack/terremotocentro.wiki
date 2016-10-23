@@ -50,12 +50,14 @@ Il nostro sito è costruito tramite [Jekyll]. [Qui] trovi una guida su come usar
 Ogni aggiornamento del sito web viene pubblicato sul sito tramite una pubblicazione del repository centrale su [Gitlab], un'altra piattaforma che consente la pubblicazione di applicazioni web. Iscrivendosi a Gitlab e creando una nuova app ti verrà chiesto se vuoi collegarti ad uno dei tuoi repository Github ed aggiornare la applicazione ad ogni aggiornamento del sito web.
 
 ### Porte
-Tutti i canali di comunicazione in termini di porte di ingresso e di uscita sono sintetizzati in questa mappa.
+Tutti i canali di comunicazione in termini di porte di ingresso e di uscita sono sintetizzati [in questa mappa](https://bubbl.us/?s=7177445#MzYwNDQ5Mi83MTc3NDQ1LzhjNTk2Y2UwYTMxOTUwNWIzOGQ3MmQ1OWI5NGI2YzNj?X).
 
-<iframe width="90%" height="600" allowfullscreen frameborder="0" src="https://bubbl.us/?s=7177445#MzYwNDQ5Mi83MTc3NDQ1LzhjNTk2Y2UwYTMxOTUwNWIzOGQ3MmQ1OWI5NGI2YzNj?X"></iframe>
-
-### Competenze
-Descrizione delle Competenze e team
 
 ### Repository
-Elenco link dei repository dei dati e del codice sorgente
+Di seguito tutti i repository che usiamo su Github al fine di orientarsi meglio. Ogni contributo è ben accetto ma per favore lavora in modo collaborativo forkando e facendo pull request su questi repository. E per ogni miglioramento apri prima un issue di discussione!
+
+- [Repository del sito e dei dati](https://github.com/emergenzeHack/terremotocentro)
+- [Repository delle segnalazioni](https://github.com/emergenzeHack/terremotocentro_segnalazioni)
+- [Repository dell'APP Android](https://github.com/emergenzeHack/terremotocentroitalia-android)
+- [Repository dell'applicazione segnalazioni da WebForm e BOT Telegram](https://github.com/emergenzeHack/terremotocentroitalia-heroku-php)
+- [Repository del BOT Facebook](https://github.com/emergenzeHack/TCI_fbMessenger_bot)
