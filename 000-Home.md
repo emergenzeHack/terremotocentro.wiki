@@ -22,10 +22,6 @@ Grazie, aspettiamo il tuo aiuto!
 
 Per coordinarci usiamo un gruppo Telegram, a cui ti puoi unire [seguendo questo link](https://telegram.me/joinchat/BgW6eEBsI3rLKsJk9L7FJg). Non essere timido, fai tutte le domande che hai in mente!
 
-## Informazioni tecniche
-
-Nella sidebar a fianco trovi le istruzioni pratiche su come usare Github, creare una copia del sito sul tuo PC per contribuire allo sviluppo, e molto altro! Buon lavoro :muscle: :muscle: 
-
 ## Documentazione tecnica
 
 [[Issue tracking Github]]
