@@ -67,5 +67,7 @@ Di seguito tutti i repository che usiamo su Github al fine di orientarsi meglio.
 - [Repository del sito e dei dati](https://github.com/emergenzeHack/terremotocentro)
 - [Repository delle segnalazioni](https://github.com/emergenzeHack/terremotocentro_segnalazioni)
 - [Repository dell'APP Android](https://github.com/emergenzeHack/terremotocentroitalia-android)
+- [Repository dei geoDati](https://github.com/emergenzeHack/terremotocentro_geodata)
+- [Repository della visualizzazione dati su mappa](https://github.com/emergenzeHack/terremotocentro_maptune)
 - [Repository dell'applicazione segnalazioni da WebForm e BOT Telegram](https://github.com/emergenzeHack/terremotocentroitalia-heroku-php)
 - [Repository del BOT Facebook](https://github.com/emergenzeHack/TCI_fbMessenger_bot)
