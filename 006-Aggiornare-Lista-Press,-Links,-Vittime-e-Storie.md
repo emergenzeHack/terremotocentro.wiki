@@ -5,6 +5,7 @@ Per gestire alcune informazioni che trovi sul sito, usiamo [questo spreadsheet o
  - l'elenco delle vittime (foglio `Elenco vittime`)
  - la rassegna stampa (foglio `Press`)
  - l'elenco delle storie di successo (foglio 'StorieDiSuccesso')
+ - l'elenco dei links utili (foglio 'LinksUtili')
 
 ## Per contribuire al meglio
 
