@@ -1,9 +1,10 @@
-*In questa pagina trovi le informazioni utili a compilare ogni foglio e indicazioni utili a moderare le informazioni e i post nel gruppo Facebook. Se hai suggerimenti per migliorare questa guida, apri un issue.*
+*In questa pagina trovi le informazioni utili a compilare ogni foglio e indicazioni utili a moderare le informazioni e i post nel gruppo Facebook.*
 
-Per gestire alcune informazioni che trovi sul sito, usiamo [questo spreadsheet online](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888) su piattaforma Google Docs. I fogli che devi usare di questo foglio sono :
+Per gestire alcune informazioni che trovi sul sito, usiamo [questo spreadsheet online](https://docs.google.com/spreadsheets/d/1-OIq4Cmb-eURusfbAVmaJONSSAqJGh7NB0dTxduwwcg/edit#gid=1997631888) su piattaforma Google Docs. I fogli che devi compilare di questo foglio sono :
 
  - l'elenco delle vittime (foglio `Elenco vittime`)
  - la rassegna stampa (foglio `Press`)
+ - l'elenco delle storie di successo (foglio 'StorieDiSuccesso')
 
 ## Per contribuire al meglio
 
