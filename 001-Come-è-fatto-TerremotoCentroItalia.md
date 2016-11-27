@@ -1,6 +1,6 @@
 [TerremotoCentroItalia](http://www.terremotocentroitalia.info) (TCI) è un progetto di informazione sul terremoto del 24 agosto 2016 avvenuto in Italia.
 
-TerremotoCentroItalia è un progetto basato su una piattaforma opensource e come tale può essere replicato per altri scopi, non solo per gestire un'emergenza ma anche per progetti che si avvalgano della partecipazione e vogliano informare su un tema.
+TerremotoCentroItalia è un progetto basato su una piattaforma opensource e come tale può essere replicato per altri scopi, non solo per gestire un'emergenza ma anche per progetti che si avvalgano della partecipazione e vogliano informare su un tema. Lo puoi considerare come un "sistema operativo" per la gestione di informazioni riguardanti una vicenda, in questo caso è applicato a quella di un sisma.
 
 A differenza di altri progetti opensource TerremotoCentroItalia non è composto solo da codice, ma si basa su una piattaforma che integra più tecnologie e canali di comunicazione i quali implementano varie funzionalità sviluppate sulla base di specifiche esigenze emerse durante la vicenda relativa all'emergenza in questione.
 
