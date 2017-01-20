@@ -1,4 +1,4 @@
-Benvenuto nel wiki di [TerremotoCentroItalia](http://www.terremotocentroitalia.info), una community basata sui *social media*, che ha come scopo quello di informare sul terremoto del 24 Agosto 2016 avvenuto in Italia.
+Benvenuto nel wiki di [TerremotoCentroItalia](http://www.terremotocentroitalia.info), una community basata sui *social media*, che nata per condividere informazioni utili e verificate sugli eventi sismici che hanno coinvolto il centro Italia a partire dal 24 agosto 2016. 
 
 Il progetto è completamente aperto e chiunque può dare il suo contributo seguendo queste linea guida.
 
