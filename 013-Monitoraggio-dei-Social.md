@@ -11,7 +11,7 @@ La principale sorgente di informazioni è il nostro gruppo Facebook ["TerremotoC
 
 Segnala casi di *spam* o i post volutamente a taglio politico o strumentale ad altri scopi. Il post segnalato deve essere rimosso se chi amministra / modera il gruppo conferma che non è appropriato. Approva tutti gli utenti che fanno richiesta di iscrizione.
 
-Per evitare doppioni, una volta inserite le informazioni nel Web Form, segnala con un commento che il post è stato preso in carico. Ad esempio, puoi scrivere: *Ok, inserito in http://terremotocentroitalia.info/donazioni/, apparirà a breve* - ricordati di cambiare il link perché si riferisca alla sezione opportuna del nostro sito.
+Per evitare doppioni, una volta inserite le informazioni nel Webform, segnala con un commento che il post è stato preso in carico. Ad esempio, puoi scrivere: *Ok, inserito in http://terremotocentroitalia.info/donazioni/, apparirà a breve* - ricordati di cambiare il link perché si riferisca alla sezione opportuna del nostro sito.
  
 ### ALTRE SEGNALAZIONI
-Possono arrivare da Twitter o da Telegram. In questo caso verranno ricondivise nel gruppo Telegram dei moderatori FB e chi è di turno si prende l’incarico di metterle in “bollettini”
+Altre segnalazioni possono arrivare da Twitter o da Telegram. In questo caso verranno ricondivise nel gruppo Telegram dei moderatori FB e chi è di turno si prende l’incarico di metterle in “bollettino” oppure se è una segnalazione particolarmente importante e urgente la inserisce direttamente nel webform.
