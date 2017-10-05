@@ -1,4 +1,4 @@
-I volontari attivi per monitorare il gruppo ["Terremoto centro Italia"](https://www.facebook.com/groups/1758670357733881/) si muovono controllando nuovi post con richieste del tipo "serve una roulotte ad amatrice”: se tra i commenti nessuno ha risposto risolvendo il problema, si inserisce [tra gli issue Github](https://github.com/emergenzeHack/terremotocentro_segnalazioni/issues) 
+I volontari attivi per monitorare il gruppo Facebook ["Terremoto centro Italia"](https://www.facebook.com/groups/1758670357733881/) si muovono controllando nuovi post con richieste del tipo "serve una roulotte ad amatrice”: se tra i commenti nessuno ha risposto risolvendo il problema, si inserisce [tra gli issue Github](https://github.com/emergenzeHack/terremotocentro_segnalazioni/issues) 
 
 
 ### STRUMENTI UTILI
